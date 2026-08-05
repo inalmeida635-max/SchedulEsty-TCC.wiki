@@ -1,29 +1,29 @@
 # Área de Atuação
 
-A definição da área de atuação do Estetify foi realizada considerando o público-alvo do projeto, a demanda por soluções tecnológicas no setor da estética e a possibilidade de expansão futura. Inicialmente, o sistema será implantado em uma região específica, permitindo validar suas funcionalidades e realizar melhorias antes de sua disponibilização em maior escala.
+A definição da área de atuação do Estetify foi realizada com o objetivo de identificar o local mais adequado para a implantação inicial do sistema e estabelecer um planejamento para sua expansão futura. Para isso, foram analisados fatores como potencial de mercado, concentração de estabelecimentos do segmento de estética e beleza, localização estratégica e viabilidade de crescimento do projeto.
 
 ---
 
 # Microrregião
 
-O Estetify será inicialmente direcionado para clínicas de estética e profissionais autônomos localizados na região de Mogi Guaçu e municípios vizinhos. A escolha dessa microrregião deve-se ao conhecimento da equipe sobre a realidade local e à facilidade de contato com os profissionais da área durante as etapas de levantamento de requisitos e validação do projeto.
+A microrregião definida para a implantação da sede do Estetify foi o município de **Campinas/SP**. Essa escolha foi realizada devido à elevada concentração de clínicas de estética, salões de beleza e profissionais autônomos, além da relevância econômica da cidade na região.
 
-A região apresenta um número significativo de estabelecimentos voltados aos segmentos de estética, beleza e bem-estar, além de profissionais autônomos que frequentemente utilizam métodos manuais para organizar seus atendimentos. Esse cenário demonstra a existência de um público com potencial para utilizar uma plataforma de gerenciamento como o Estetify.
-
-A implantação inicial nessa região também possibilita acompanhar de perto a utilização do sistema, coletar sugestões de melhoria e realizar ajustes conforme as necessidades dos usuários.
+Outro fator considerado foi o potencial de mercado, que apresenta condições favoráveis para alcançar a meta estimada de aproximadamente **143 clientes ativos**, quantidade necessária para garantir a viabilidade financeira do projeto durante sua fase inicial. Dessa forma, Campinas oferece um ambiente propício para validar a plataforma, conquistar os primeiros clientes e consolidar a presença do sistema no mercado. 
 
 ---
 
 # Macrorregião
 
-Após a conclusão da fase inicial e a validação do sistema, o objetivo é expandir gradualmente a utilização do Estetify para outras cidades do estado de São Paulo e, posteriormente, para outras regiões do Brasil.
+Como estratégia de crescimento, foi definida uma macrorregião composta pelos municípios de **Jundiaí, Americana e Limeira**. Essas cidades foram selecionadas por sua proximidade geográfica com Campinas, facilidade logística e potencial de mercado para a comercialização do Estetify.
 
-Essa expansão poderá ocorrer por meio de estratégias como:
+A expansão para essas localidades permitirá ampliar gradualmente a base de clientes, fortalecer a presença da empresa no interior do estado de São Paulo e aumentar a competitividade do sistema no segmento de gestão para clínicas de estética.
 
-- divulgação em redes sociais e campanhas de marketing digital;
-- parcerias com clínicas de estética e profissionais da área;
-- ampliação do sistema para atender novas cidades e estados;
-- inclusão de novas funcionalidades conforme a demanda dos usuários;
-- desenvolvimento de novos serviços relacionados à gestão de clínicas e estabelecimentos de estética.
+Entre as cidades selecionadas, **Jundiaí** possui prioridade alta de implantação, devido ao maior número estimado de estabelecimentos voltados ao setor da estética. Já **Americana** e **Limeira** foram classificadas com prioridade média, representando importantes oportunidades para a continuidade da expansão do projeto. 
 
-Com essa estratégia, espera-se que o Estetify amplie sua presença no mercado, tornando-se uma solução cada vez mais completa para o gerenciamento de negócios do setor de estética e beleza.
+---
+
+# Conclusão
+
+Com base no estudo realizado, concluiu-se que Campinas apresenta condições favoráveis para sediar a implantação inicial do Estetify, reunindo características que contribuem para a viabilidade econômica e operacional do projeto.
+
+Da mesma forma, a definição da macrorregião composta por Jundiaí, Americana e Limeira estabelece um planejamento de expansão consistente, permitindo que o sistema alcance novos mercados de forma gradual e sustentável. Essa estratégia fortalece o potencial de crescimento do Estetify e amplia suas oportunidades de atuação no setor de tecnologia voltado à gestão de estabelecimentos de estética e beleza. 
