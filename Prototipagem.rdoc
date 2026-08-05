@@ -1,9 +1,0 @@
-A etapa de prototipagem foi fundamental para o desenvolvimento do Estetify, pois permitiu estruturar e visualizar a interface do sistema antes da implementação final. Esse processo foi realizado em três etapas, possibilitando melhorias progressivas no design, usabilidade e experiência do usuário. 
-
-Inicialmente, foi desenvolvido o protótipo de baixa fidelidade, com foco na organização inicial das telas, definição do fluxo de navegação e disposição dos principais elementos do sistema. Nessa fase, o objetivo foi estruturar as ideias de forma simples e funcional. 
-
-Em seguida, foi elaborado o protótipo de média fidelidade, no qual as telas passaram a apresentar maior detalhamento visual, incluindo melhor organização dos componentes, padronização da interface e definição mais clara das funcionalidades. 
-
-Por fim, com base nas análises e melhorias realizadas nas etapas anteriores, foi desenvolvido o protótipo de alta fidelidade, apresentando um design mais refinado, visual mais próximo da versão final do sistema e maior atenção à identidade visual, usabilidade e experiência do usuário. 
-
-Esse processo de evolução permitiu aprimorar continuamente o projeto, garantindo uma interface mais intuitiva, moderna e alinhada às necessidades do público-alvo. 
