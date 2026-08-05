@@ -4,7 +4,7 @@
 
 Os requisitos funcionais representam as funcionalidades que o sistema deverá executar para atender às necessidades dos usuários. Esses requisitos foram definidos durante o levantamento de requisitos e servem como base para o desenvolvimento da aplicação.
 
-| Código | Requisito | Descrição |
+| Código | Requisito | Descrição | 
 |---------|-----------|-----------|
 | RF01 | Cadastro de usuários | Permitir que novos usuários criem uma conta no sistema. |
 | RF02 | Login | Permitir que usuários acessem o sistema utilizando e-mail e senha. |
@@ -152,105 +152,173 @@ As principais telas desenvolvidas foram:
 
 Cada tela foi projetada com foco na simplicidade, organização das informações e facilidade de navegação, buscando oferecer uma experiência agradável para os usuários.
 
-## Tela de Login
+# ADMIN
 
-<img width="700" alt="Tela de Login" src="https://github.com/user-attachments/assets/d70c97de-3e59-4777-905a-39d0d330e3af">
+## Tela 1. 
 
-**Objetivo:** Permitir que o usuário acesse sua conta por meio de e-mail e senha.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de cadastro permite que uma nova clínica ou administrador crie uma conta no sistema. Nela são solicitadas informações como nome, sobrenome, e-mail, telefone e senha, possibilitando o registro inicial do usuário para utilização da plataforma.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-Após realizar o login, o usuário escolhe qual perfil deseja utilizar. Ao selecionar Clínica/Admin, o sistema libera todas as funcionalidades administrativas.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-Após a realização do cadastro, o sistema direciona o usuário para a tela de verificação de e-mail, onde é necessário informar o código enviado ao endereço eletrônico cadastrado. Esse procedimento garante maior segurança e confirma a autenticidade do e-mail informado.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de recuperação de senha possibilita que o administrador solicite o envio de um link para redefinir sua senha caso não consiga acessar a conta. Basta informar o e-mail cadastrado para iniciar o processo de recuperação.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-É a tela principal do sistema. Nela são apresentados indicadores importantes para a gestão da clínica, como quantidade de agendamentos do dia, faturamento mensal, número de clientes ativos, avaliação média dos atendimentos, serviços mais procurados, agenda do dia e notificações recentes. Seu objetivo é fornecer uma visão rápida da situação da empresa.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de agenda permite organizar todos os atendimentos da clínica por meio das visualizações diária, semanal e mensal. O administrador pode acompanhar a disponibilidade dos profissionais, visualizar os horários ocupados, consultar informações dos atendimentos e cadastrar novos agendamentos, tornando o gerenciamento da rotina mais prático e organizado.
+<img width="700" alt="Tela1" src="https://github.com/user-attachments/assets/ff3f28a5-cee4-40ef-974f-7a065cc038e7">
 
+**Objetivo:** É a tela inicial do sistema, onde o administrador informa seu e-mail e senha para acessar a plataforma. 
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de clientes reúne todos os usuários cadastrados na clínica, permitindo pesquisar, filtrar e visualizar informações de cada cliente. Além disso, o administrador pode cadastrar novos clientes, editar seus dados, acessar o perfil completo e iniciar contato por meio do WhatsApp.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de agendamentos apresenta uma listagem completa de todos os atendimentos cadastrados, exibindo informações como cliente, profissional responsável, serviço, data, horário, valor e situação do agendamento. Nessa mesma tela o administrador pode editar, reagendar ou cancelar um atendimento quando necessário.
+## Tela 2.
 
+<img width="700" alt="Tela2" src="https://github.com/user-attachments/assets/7380a0ee-2c90-43e8-90de-033e1a12f9ed">
+
+**Objetivo:** Permite que uma nova clínica ou administrador crie uma conta no sistema. Nela são solicitadas informações como nome, sobrenome, e-mail, telefone e senha, possibilitando o registro inicial do usuário para utilização da plataforma.
+
+## Tela 3.
+
+<img width="700" alt="Tela3" src="https://github.com/user-attachments/assets/3d34fefb-568f-45de-b5dc-f99a3ee0cd5e">
+
+**Objetivo:** Após realizar o login, o usuário escolhe qual perfil deseja utilizar. Ao selecionar Clínica/Admin, o sistema libera todas as funcionalidades administrativas.
+
+## Tela 4.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de serviços permite cadastrar e gerenciar todos os procedimentos oferecidos pela clínica. Para cada serviço podem ser definidos o nome, categoria, duração, descrição e valor, facilitando sua utilização durante os agendamentos e mantendo o catálogo sempre atualizado.
+<img width="700" alt="Tela4" src="https://github.com/user-attachments/assets/ba73e6ee-071d-4bcd-b443-b9a1d86e2741" />
+
+**Objetivo:** Após a realização do cadastro, o sistema direciona o usuário para a tela de verificação de e-mail, onde é necessário informar o código enviado ao endereço eletrônico cadastrado. 
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de profissionais concentra o cadastro da equipe da clínica, apresentando informações como especialidade, avaliações, quantidade de atendimentos realizados e percentual de comissão. Dessa forma, o administrador consegue acompanhar o desempenho e organizar melhor a equipe de trabalho.
+## Tela 5.
+
+<img width="700" alt="Tela5" src="https://github.com/user-attachments/assets/0f56c508-0023-4310-8e26-55e7c40b6275" />
+
+**Objetivo:** A tela de recuperação de senha possibilita que o administrador solicite o envio de um link para redefinir sua senha caso não consiga acessar a conta. Basta informar o e-mail cadastrado para iniciar o processo de recuperação.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela financeira permite controlar toda a movimentação econômica da clínica, reunindo informações sobre receitas, despesas, faturamento e pagamentos realizados. Esses dados auxiliam no acompanhamento da saúde financeira do estabelecimento e facilitam a tomada de decisões administrativas.
+## Tela 6.
+
+<img width="700" alt="Tela6" src="https://github.com/user-attachments/assets/556223cf-848f-445e-97a2-c000ca6a233e" />
+
+**Objetivo:** É a tela principal do sistema. Nela são apresentados indicadores importantes para a gestão da clínica, como quantidade de agendamentos do dia, faturamento mensal, número de clientes ativos, avaliação média dos atendimentos, serviços mais procurados, agenda do dia e notificações recentes. 
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de relatórios disponibiliza indicadores e gráficos relacionados ao funcionamento da clínica, apresentando informações como faturamento, crescimento da carteira de clientes, produtividade dos profissionais e serviços mais realizados. Esses relatórios fornecem uma visão estratégica para auxiliar no planejamento do negócio.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de mensagens centraliza a comunicação entre a clínica e seus clientes, permitindo acompanhar conversas, responder solicitações e manter um histórico organizado dos contatos realizados.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de notificações reúne todos os avisos importantes do sistema, como novos agendamentos, cancelamentos, estoque baixo, mensagens recebidas e avaliações realizadas pelos clientes, mantendo o administrador sempre atualizado sobre os acontecimentos da clínica.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de campanhas permite criar ações promocionais para divulgação dos serviços da clínica, possibilitando o envio de ofertas, descontos e comunicados aos clientes cadastrados, fortalecendo o relacionamento e incentivando novos agendamentos.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de fidelidade possibilita acompanhar a pontuação acumulada pelos clientes e gerenciar os benefícios oferecidos pela clínica. Esse recurso contribui para aumentar a retenção de clientes e incentivar a realização de novos procedimentos.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela do assistente virtual disponibiliza um recurso de apoio ao administrador, oferecendo respostas rápidas sobre funcionalidades do sistema e auxiliando na execução de tarefas relacionadas à gestão da clínica.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de estoque é responsável pelo controle dos produtos utilizados nos procedimentos estéticos. Nela é possível acompanhar a quantidade disponível, produtos próximos do vencimento, estoque mínimo e fornecedores, evitando desperdícios e falta de materiais.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de fornecedores reúne as informações das empresas responsáveis pelo abastecimento da clínica, permitindo organizar contatos, acompanhar os parceiros comerciais e facilitar futuras compras de produtos.
- 
-Fonte: (AUTORIA PRÓPRIA, 2026)
+## Tela 7.
+
+<img width="700" alt="Tela7" src="https://github.com/user-attachments/assets/3907b076-2423-419e-bb83-a5659b9adb05" />
+
+**Objetivo:** A tela de agenda permite organizar todos os atendimentos da clínica por meio das visualizações diária, semanal e mensal. O administrador pode acompanhar a disponibilidade dos profissionais, visualizar os horários ocupados, consultar informações dos atendimentos e cadastrar novos agendamentos, tornando o gerenciamento da rotina mais prático e organizado.
 
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de configurações permite personalizar o funcionamento do sistema, possibilitando alterar informações da clínica, gerenciar usuários, definir permissões e configurar preferências gerais da plataforma.
-2.3.1 – Interface do Cliente
+## Tela 8.
+
+<img width="700" alt="Tela8" src="https://github.com/user-attachments/assets/aa17e76b-8e94-4aec-9831-ebd53ea99c65" />
+
+**Objetivo:** A tela de clientes reúne todos os usuários cadastrados na clínica, permitindo pesquisar, filtrar e visualizar informações de cada cliente. Além disso, o administrador pode cadastrar novos clientes, editar seus dados, acessar o perfil completo e iniciar contato por meio do WhatsApp.
+
+## Tela 9.
+
+<img width="700" alt="Tela9" src="https://github.com/user-attachments/assets/19a97478-9d4f-434d-a6f5-d25cfb2e3ecd" />
+
+**Objetivo:** A tela de agendamentos apresenta uma listagem completa de todos os atendimentos cadastrados, exibindo informações como cliente, profissional responsável, serviço, data, horário, valor e situação do agendamento. Nessa mesma tela o administrador pode editar, reagendar ou cancelar um atendimento quando necessário.
+
+## Tela 10.
+
+<img width="700" alt="Tela10" src="https://github.com/user-attachments/assets/0bf6764b-1a37-4077-8bb8-2bec6815c0cc" />
+
+**Objetivo:** A tela de serviços permite cadastrar e gerenciar todos os procedimentos oferecidos pela clínica. Para cada serviço podem ser definidos o nome, categoria, duração, descrição e valor, facilitando sua utilização durante os agendamentos e mantendo o catálogo sempre atualizado.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A página inicial apresenta um resumo das principais informações do cliente dentro da plataforma, exibindo os próximos agendamentos, pontuação do programa de fidelidade, promoções disponíveis e demais informações relevantes, proporcionando uma visão rápida dos serviços da clínica.
+## Tela 11.
+
+<img width="700" alt="Tela11" src="https://github.com/user-attachments/assets/687e8ad0-40b9-4383-9c80-74f1d8e131ca" />
+
+**Objetivo:** A tela de profissionais concentra o cadastro da equipe da clínica, apresentando informações como especialidade, avaliações, quantidade de atendimentos realizados e percentual de comissão. 
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
+## Tela 12.
+
+<img width="700" alt="Tela12" src="https://github.com/user-attachments/assets/974fc675-91d4-4cb4-a1ea-defbdbc75e8c" />
+
+
+
+**Objetivo:** A tela financeira permite controlar toda a movimentação econômica da clínica, reunindo informações sobre receitas, despesas, faturamento e pagamentos realizados. 
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de agendamento permite que o cliente escolha o procedimento desejado, selecione o profissional responsável, defina a data e visualize os horários disponíveis para realizar a marcação do atendimento de forma simples e rápida.
+## Tela 13.
+
+<img width="700" alt="Tela13" src="https://github.com/user-attachments/assets/f2d26abc-45f6-4445-8496-8dbc0462eac8" />
+
+
+**Objetivo:** A tela de relatórios disponibiliza indicadores e gráficos relacionados ao funcionamento da clínica, apresentando informações como faturamento, crescimento da carteira de clientes, produtividade dos profissionais e serviços mais realizados. 
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de meus agendamentos reúne todos os atendimentos futuros do cliente, permitindo consultar informações sobre cada procedimento e, quando permitido pela clínica, reagendar ou cancelar um horário previamente marcado.
+## Tela 14.
+
+<img width="700" alt="Tela14" src="https://github.com/user-attachments/assets/32c905c8-3bda-40af-841c-7714a7948875" />
+
+**Objetivo:** A tela de mensagens centraliza a comunicação entre a clínica e seus clientes, permitindo acompanhar conversas, responder solicitações e manter um histórico organizado dos contatos realizados.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de histórico apresenta todos os procedimentos já realizados pelo cliente, permitindo consultar datas, profissionais responsáveis, serviços executados e demais informações referentes aos atendimentos anteriores.
+## Tela 15.
+
+<img width="700" alt="Tela15" src="https://github.com/user-attachments/assets/e8835710-8a5d-49d5-8429-156472309fb6" />
+
+**Objetivo:** A tela de notificações reúne todos os avisos importantes do sistema, como novos agendamentos, cancelamentos, estoque baixo, mensagens recebidas e avaliações realizadas pelos clientes, mantendo o administrador sempre atualizado sobre os acontecimentos da clínica.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de avaliações permite que o cliente registre sua opinião sobre os atendimentos recebidos, atribuindo notas e comentários que poderão ser utilizados pela clínica para acompanhar a satisfação dos usuários e promover melhorias nos serviços.
+## Tela 16.
+
+<img width="700" alt="Tela16" src="https://github.com/user-attachments/assets/e4d8dc34-fc49-476e-9dec-edc7dd9daf57" />
+
+**Objetivo:** A tela de campanhas permite criar ações promocionais para divulgação dos serviços da clínica, possibilitando o envio de ofertas, descontos e comunicados aos clientes cadastrados, fortalecendo o relacionamento e incentivando novos agendamentos.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de pagamentos reúne todas as informações financeiras relacionadas aos atendimentos do cliente, permitindo consultar pagamentos realizados, valores pendentes e o histórico das transações efetuadas na clínica.
+## Tela 17.
+
+<img width="700" alt="Tela17" src="https://github.com/user-attachments/assets/de20fdc8-0435-44a1-8b2d-61911667ac03" />
+
+**Objetivo:** A tela de fidelidade possibilita acompanhar a pontuação acumulada pelos clientes e gerenciar os benefícios oferecidos pela clínica. Esse recurso contribui para aumentar a retenção de clientes e incentivar a realização de novos procedimentos.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de fidelidade apresenta a pontuação acumulada pelo cliente e os benefícios disponíveis para utilização, incentivando sua permanência na clínica por meio de recompensas e vantagens exclusivas.
+## Tela 18.
+
+<img width="700" alt="Tela18" src="https://github.com/user-attachments/assets/bcb55527-313b-40f7-a87b-6315f949dc4d" />
+
+**Objetivo:** A tela do assistente virtual disponibiliza um recurso de apoio ao administrador, oferecendo respostas rápidas sobre funcionalidades do sistema e auxiliando na execução de tarefas relacionadas à gestão da clínica.
  
-Fonte: (AUTORIA PRÓPRIA, 2026)
-A tela de perfil permite que o cliente visualize e atualize seus dados cadastrais, como telefone, e-mail e demais informações pessoais, garantindo que seus dados permaneçam sempre atualizados no sistema.
+## Tela 19.
+
+<img width="700" alt="Tela19" src="https://github.com/user-attachments/assets/2dbb96fc-38fe-4482-ae7f-0608b1ebfc49" />
+
+**Objetivo:** A tela de estoque é responsável pelo controle dos produtos utilizados nos procedimentos estéticos. Nela é possível acompanhar a quantidade disponível, produtos próximos do vencimento, estoque mínimo e fornecedores, evitando desperdícios e falta de materiais.
+ 
+## Tela 20.
+
+<img width="700" alt="Tela20" src="https://github.com/user-attachments/assets/bf754940-d280-4463-8dcf-4adbe33d323d" />
+
+**Objetivo:** A tela de fornecedores reúne as informações das empresas responsáveis pelo abastecimento da clínica, permitindo organizar contatos, acompanhar os parceiros comerciais e facilitar futuras compras de produtos.
+ 
+## Tela 21.
+
+<img width="700" alt="Tela21" src="https://github.com/user-attachments/assets/2cf913f8-1884-4365-8831-33422053ec11" />
+
+<img width="700" alt="Tela22" src="https://github.com/user-attachments/assets/8f750184-dd9d-4494-916f-7667b6c42ba5" />
+
+**Objetivo:** A tela de configurações permite personalizar o funcionamento do sistema, possibilitando alterar informações da clínica, gerenciar usuários, definir permissões e configurar preferências gerais da plataforma.
+
+## Tela 22.
+
+<img width="700" alt="Tela22" src="https://github.com/user-attachments/assets/3ce9c9fb-c920-4dcc-b18b-8cc507d42318" />
+
+**Objetivo:** A página inicial apresenta um resumo das principais informações do cliente dentro da plataforma, exibindo os próximos agendamentos, pontuação do programa de fidelidade, promoções disponíveis e demais informações relevantes, proporcionando uma visão rápida dos serviços da clínica.
+
+## Tela 23.
+
+
+**Objetivo:** A tela de agendamento permite que o cliente escolha o procedimento desejado, selecione o profissional responsável, defina a data e visualize os horários disponíveis para realizar a marcação do atendimento de forma simples e rápida.
+ 
+## Tela 24.
+
+**Objetivo:** A tela de meus agendamentos reúne todos os atendimentos futuros do cliente, permitindo consultar informações sobre cada procedimento e, quando permitido pela clínica, reagendar ou cancelar um horário previamente marcado.
+ 
+## Tela 25.
+
+**Objetivo:** A tela de histórico apresenta todos os procedimentos já realizados pelo cliente, permitindo consultar datas, profissionais responsáveis, serviços executados e demais informações referentes aos atendimentos anteriores.
+ 
+## Tela 26.
+
+**Objetivo:** A tela de avaliações permite que o cliente registre sua opinião sobre os atendimentos recebidos, atribuindo notas e comentários que poderão ser utilizados pela clínica para acompanhar a satisfação dos usuários e promover melhorias nos serviços.
+ 
+## Tela 27.
+
+**Objetivo:** A tela de pagamentos reúne todas as informações financeiras relacionadas aos atendimentos do cliente, permitindo consultar pagamentos realizados, valores pendentes e o histórico das transações efetuadas na clínica.
+ 
+## Tela 28.
+**Objetivo:** A tela de fidelidade apresenta a pontuação acumulada pelo cliente e os benefícios disponíveis para utilização, incentivando sua permanência na clínica por meio de recompensas e vantagens exclusivas.
+ 
+## Tela 29.
+
+**Objetivo:** A tela de perfil permite que o cliente visualize e atualize seus dados cadastrais, como telefone, e-mail e demais informações pessoais, garantindo que seus dados permaneçam sempre atualizados no sistema.
 
 
 
