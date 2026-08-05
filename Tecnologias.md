@@ -9,11 +9,9 @@
 ## Linguagem de Programação
  As linguagens de programação são responsáveis por transformar as ideias do projeto em um sistema funcional. No Estetify, utilizamos tecnologias voltadas para o desenvolvimento web, permitindo criar uma aplicação organizada, segura e de fácil manutenção.
  Cada linguagem possui uma função específica dentro do sistema e, juntas, fazem com que todas as funcionalidades funcionem corretamente.
-
 ### Desktop
  As aplicações desktop são programas instalados diretamente no computador do usuário. Elas costumam funcionar localmente e, em muitos casos, não dependem do navegador para serem utilizadas.
  Durante o desenvolvimento do projeto, estudamos esse tipo de aplicação, mas optamos por desenvolver uma aplicação web. Essa escolha permite que o Estetify seja acessado de qualquer lugar com internet, oferecendo mais praticidade para os profissionais da área da estética.
-
 ### Web
  O Estetify foi desenvolvido como uma aplicação web. O sistema pode ser utilizado diretamente pelo navegador, sem a necessidade de instalar programas no computador, notebook ou celular.
  Essa escolha facilita o acesso dos usuários, permitindo que clínicas e profissionais gerenciem clientes, serviços e agendamentos utilizando diferentes dispositivos conectados à internet.
@@ -61,12 +59,31 @@ Nele são armazenadas todas as informações cadastradas no Estetify, como clien
  O MySQL foi escolhido como banco de dados do projeto por ser uma ferramenta gratuita, confiável e bastante utilizada no desenvolvimento de sistemas web que aprendemos.
 Nele são armazenadas todas as informações cadastradas no Estetify, como clientes, profissionais, serviços e agendamentos. Isso permite que os dados sejam organizados e consultados sempre que necessário.
 
+## Engenharia de Software
+ Durante o desenvolvimento do Estetify, aplicamos os conceitos da Engenharia de Software para organizar todas as etapas do projeto. Inicialmente, realizamos o levantamento dos requisitos para identificar as necessidades do sistema. Em seguida, planejamos as funcionalidades, desenvolvemos a modelagem, implementamos a aplicação e realizamos os testes. Seguir essas etapas foi fundamental para manter o projeto organizado, facilitar a identificação e correção de erros e garantir que o sistema atendesse às necessidades dos usuários.
+
 ## Inteligência Artificial
 A inteligência artificial é representada como uma área da computação voltada ao desenvolvimento de sistemas capazes de realizar tarefas que simulam a inteligência humana, como análise de dados e tomada de decisões. No Estetify, sua utilização é prevista como uma funcionalidade futura,  permitindo analisar o comportamento dos usuários e recomendar serviços personalizados, proporcionando uma experiência mais eficiente e personalizada. 
 
 ## Sistemas Similares 
 A análise de sistemas similares permite identificar funcionalidades, limitações e oportunidades de melhoria em soluções já existentes. Esse processo contribui para o desenvolvimento de um sistema mais eficiente, competitivo  e alinhado ás necessidades dos usuários. No Estetify, essa análise auxilia na definição de recursos que agregam maior qualidade e diferencial á aplicação. 
 
+## História da Estética 
+ Os cuidados com a beleza existem há milhares de anos e fazem parte da história de diferentes civilizações. Com o passar do tempo, a área da estética evoluiu bastante, acompanhando o desenvolvimento de novas técnicas, equipamentos e procedimentos.
+Hoje, além dos tratamentos estéticos, a tecnologia também faz parte desse mercado, ajudando profissionais a organizar atendimentos e melhorar a experiência dos clientes.
+
+## Sistema de Agendamento na área da Estética 
+ Os sistemas de agendamento são ferramentas digitais que ajudam clínicas e profissionais a organizar seus horários de atendimento.
+No Estetify essa funcionalidade permite cadastrar clientes, escolher datas e horários disponíveis e evitar conflitos na agenda. Isso torna a rotina mais organizada e reduz problemas causados por marcações feitas manualmente.
+
 ## Gestão de Clientes na Área de Estética
 A gestão de clientes consiste na organização das informações relacionadas aos atendimentos, como dados cadastrais, histórico de procedimentos e preferências dos usuários. A informatização desse processo facilita a administração do estabelecimento, melhora o relacionamento com os clientes e contribui para um atendimento mais eficiente. 
   No Estetify, essa funcionalidade permite maior controle e organização das atividades realizadas pelos profissionais da área da estética.
+
+## Transformação Digital na Área da Estética  
+ A transformação digital está presente em praticamente todos os setores, inclusive na área da estética.
+Atividades que antes eram feitas em agendas de papel ou aplicativos de mensagens passaram a ser realizadas por sistemas específicos. O Estetify foi desenvolvido justamente com esse objetivo: facilitar a gestão da clínica, centralizando todas as informações em uma única plataforma.
+
+## Importância da Automação de Processos
+ Automatizar processos significa deixar que o próprio sistema execute tarefas que antes eram feitas manualmente.
+No Estetify isso acontece em funções como organização da agenda, cadastro de clientes e gerenciamento dos atendimentos. Com essa automação, o profissional economiza tempo, reduz erros dos agendamentos e pagamentos e consegue focar mais na qualidade do atendimento.
