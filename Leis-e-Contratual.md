@@ -59,4 +59,4 @@ Os principais documentos são:
 - **Termo de Uso:** estabelece as condições para utilização da plataforma, responsabilidades dos usuários e regras de utilização.
 - **Contrato de Prestação de Serviços:** define as obrigações da empresa desenvolvedora e dos clientes durante a utilização do sistema.
 
-Esses documentos fortalecem a relação de confiança entre a plataforma e seus usuários, garantindo maior segurança jurídica e transparência na prestação do serviço.
+Esses documentos fortalecem a relação de confiança entre a plataforma e seus usuários, garantindo maior segurança jurídica e transparência na prestação dos serviços.
