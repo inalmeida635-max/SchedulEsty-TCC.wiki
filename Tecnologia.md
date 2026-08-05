@@ -11,17 +11,17 @@
  O conteúdo apresenta os servidores como os componentes fundamentais para o funcionamento das aplicações web, responsáveis pelo processamento das solicitações enviadas pelos usuários e pela execução da lógica do sistema. Também é abordada a evolução dos servidores ao longo do desenvolvimento das redes de computadores, destacando sua capacidade atual de atender um grande número de acessos simultaneamente. 
  É explicado o funcionamento da arquitetura cliente-servidor, na qual o navegador realiza solicitações enquanto o servidor processa essas requisições e devolve as informações correspondentes. No desenvolvimento do Estetify, o servidor é responsável por validar informações, realizar autenticação de usuários, processar cadastros, gerenciar agendamentos e estabelecer comunicação com o banco de dados.
  Também é ressaltada a importância da estabilidade e da capacidade de processamento do servidor para garantir que diversos usuários possam utilizar a aplicação simultaneamente sem comprometer seu desempenho.
-     ### SERVIDOR LOCAL 
+### SERVIDOR LOCAL 
        O servidor local é utilizado durante o desenvolvimento da aplicação, permitindo que o sistema seja executado diretamente no computador do desenvolvedor antes de sua publicação. Esse ambiente possibilita a realização de testes, identificação de erros e validação das funcionalidades de forma prática e segura. No desenvolvimento do Estetify, o servidor local é empregado para verificar o funcionamento de recursos como login, cadastro e agendamentos, contribuindo para a qualidade e estabilidade do sistema. 
-    ### SERVIDOR WEB
+### SERVIDOR WEB
       O servidor web é responsável por hospedar a aplicação de disponibilizá-la na internet para o acesso dos usuários. Seu funcionamento consiste em receber requisições dos navegadores, processá-las e enviar respostas correspondentes.
       Diferentemente do servidor local, deve suportar diversos acessos simultâneos, garantindo desempenho, segurança e disponibilidade. No Estetify, essa tecnologia permite que clientes e profissionais utilizem o sistema de qualquer lugar e em tempo real 
 
 ## BANCO DE DADOS
   O banco de dados é responsável pelo armazenamento organizado das informações utilizadas pelo sistema. Sua função é garantir que os dados possam ser cadastrados, consultados, atualizados e recuperados sempre que necessário. No Estetify, são armazenadas informações como dados dos clientes, serviços oferecidos e agendamentos realizados, assegurando organização ,confiabilidade e persistência das informações. 
-   ### MODELO LÓGICO
-     O modelo lógico representa a estrutura detalhada do banco de dados, definindo tabelas, atributos e relacionamentos entre as informações. Sua elaboração contribui para evitar redundâncias, garantir a integridade dos dados e organizar corretamente as entidades do sistema. No Estetify, esse modelo estabelece a relação entre clientes, profissionais, serviços e agendamentos. 
-  ### MODELO CONCEITUAL
+### MODELO LÓGICO
+     O modelo lógico representa a estrutura detalhada do banco de dados, definindo tabelas, atributos e relacionamentos entre as informações. Sua elaboração contribui para evitar redundâncias, garantir a integridade dos dados e organizar corretamente as entidades do sistema. No Estetify, esse modelo estabelece a relação entre clientes, profissionais, serviços e agendamentos.
+### MODELO CONCEITUAL
      O modelo conceitual corresponde á representação inicial do banco de dados, identificando as entidades e seus relacionamentos sem considerar aspectos técnicos da implementação. Essa etapa facilita o planejamento da estrutura do sistema e serve como base para o desenvolvimento do modelo lógico e da implementação do banco de dados. 
 
 ## INTELIGÊNCIA ARTIFICIAL 
