@@ -2,6 +2,22 @@
  O capítulo apresenta os principais recursos tecnológicos empregados no desenvolvimento do sistema Estetify, evidenciando sua importância para a construção de uma aplicação web segura, organizada e eficiente. Inicialmente, é explicado que o desenvolvimento de sistemas modernos depende da integração de diferentes tecnologias, distribuídas em camadas responsáveis pela interface com o usuário, pelo processamento das informações e pelo armazenamento dos dados. Essa divisão possibilita maior organização do código, facilidade de manutenção e expansão da aplicação.
  Também é destacado que a utilização dessas tecnologias permite automatizar processos administrativos, como o cadastro de clientes, o gerenciamento de serviços e o controle  de agendamentos, substituindo procedimentos manuais e reduzindo a ocorrência de erros. Além disso, são abordados conceitos relacionados á engenharia de Software, boas práticas de programação e segurança da informação, ressaltando a necessidade de proteger os dados pessoais dos usuários e garantir a confiabilidade do nosso sistema.
 
+## Lógica de Programação
+ A lógica de programação foi um dos primeiros conceitos utilizados no desenvolvimento do Estetify. Antes de começar a programar, foi necessário definir como cada funcionalidade iria funcionar, criando uma sequência lógica para que o sistema executasse corretamente cada ação.
+ Em nosso projeto, a lógica foi aplicada em funções como cadastro de clientes, login, agendamento de horários e organização dos serviços. Dessa forma, todas as informações são processadas de maneira correta, evitando erros e garantindo o funcionamento do sistema.
+
+## Linguagem de Programação
+ As linguagens de programação são responsáveis por transformar as ideias do projeto em um sistema funcional. No Estetify, utilizamos tecnologias voltadas para o desenvolvimento web, permitindo criar uma aplicação organizada, segura e de fácil manutenção.
+ Cada linguagem possui uma função específica dentro do sistema e, juntas, fazem com que todas as funcionalidades funcionem corretamente.
+
+### Desktop
+ As aplicações desktop são programas instalados diretamente no computador do usuário. Elas costumam funcionar localmente e, em muitos casos, não dependem do navegador para serem utilizadas.
+ Durante o desenvolvimento do projeto, estudamos esse tipo de aplicação, mas optamos por desenvolver uma aplicação web. Essa escolha permite que o Estetify seja acessado de qualquer lugar com internet, oferecendo mais praticidade para os profissionais da área da estética.
+
+### Web
+ O Estetify foi desenvolvido como uma aplicação web. O sistema pode ser utilizado diretamente pelo navegador, sem a necessidade de instalar programas no computador, notebook ou celular.
+ Essa escolha facilita o acesso dos usuários, permitindo que clínicas e profissionais gerenciem clientes, serviços e agendamentos utilizando diferentes dispositivos conectados à internet.
+
 ## Navegadores
  O conteúdo aborda a função dos navegadores web como responsáveis pela interpretação e exibição das aplicações desenvolvidas para a internet. É explicado que esses programas processam códigos escritos em HTML, CSS e JavaScript, transformando-os em interfaces gráficas que possibilitam a interação entre o usuário e o sistema.
  Além de apresentar a evolução histórica dos navegadores, desde os primeiros softwares até os mais utilizados atualmente, o capítulo também descreve seu funcionamento técnico, enfatizando o uso dos motores de renderização e da estrutura DOM (Document Object Model), responsável pela organização dos elementos da página.
@@ -18,12 +34,32 @@ O servidor local é utilizado durante o desenvolvimento da aplicação, permitin
 O servidor web é responsável por hospedar a aplicação de disponibilizá-la na internet para o acesso dos usuários. Seu funcionamento consiste em receber requisições dos navegadores, processá-las e enviar respostas correspondentes.
       Diferentemente do servidor local, deve suportar diversos acessos simultâneos, garantindo desempenho, segurança e disponibilidade. No Estetify, essa tecnologia permite que clientes e profissionais utilizem o sistema de qualquer lugar e em tempo real 
 
+## XAMPP
+ Para desenvolvermos o Estetify utilizamos o XAMPP, um ambiente que permite executar o sistema localmente durante o desenvolvimento.
+Com ele foi possível utilizar o servidor Apache e o banco de dados MySQL para testar todas as funcionalidades antes da publicação do sistema, facilitando a identificação e correção de possíveis erros.
+
+## HTML
+ O HTML foi utilizado para criar toda a estrutura das páginas do Estetify. Com ele foram desenvolvidas telas como login, cadastro de clientes, cadastro de profissionais, agendamento e demais páginas do sistema.
+Ele organiza todos os elementos que aparecem para o usuário, servindo como base para o desenvolvimento da interface.
+
+## CSS
+ O CSS foi utilizado para definir toda a aparência visual do Estetify. Por meio dele configuramos as cores, fontes, tamanhos, espaçamentos e posicionamento dos elementos da interface.
+Além de deixar o sistema mais bonito, o CSS também contribui para oferecer uma navegação mais agradável e intuitiva aos usuários.
+
 ## Banco de Dados
   O banco de dados é responsável pelo armazenamento organizado das informações utilizadas pelo sistema. Sua função é garantir que os dados possam ser cadastrados, consultados, atualizados e recuperados sempre que necessário. No Estetify, são armazenadas informações como dados dos clientes, serviços oferecidos e agendamentos realizados, assegurando organização ,confiabilidade e persistência das informações. 
 ### Modelo Lógico
 O modelo lógico representa a estrutura detalhada do banco de dados, definindo tabelas, atributos e relacionamentos entre as informações. Sua elaboração contribui para evitar redundâncias, garantir a integridade dos dados e organizar corretamente as entidades do sistema. No Estetify, esse modelo estabelece a relação entre clientes, profissionais, serviços e agendamentos.
 ### Modelo Conceitual
 O modelo conceitual corresponde á representação inicial do banco de dados, identificando as entidades e seus relacionamentos sem considerar aspectos técnicos da implementação. Essa etapa facilita o planejamento da estrutura do sistema e serve como base para o desenvolvimento do modelo lógico e da implementação do banco de dados. 
+
+## MySQL
+ O MySQL foi escolhido como banco de dados do projeto por ser uma ferramenta gratuita, confiável e bastante utilizada no desenvolvimento de sistemas web que aprendemos.
+Nele são armazenadas todas as informações cadastradas no Estetify, como clientes, profissionais, serviços e agendamentos. Isso permite que os dados sejam organizados e consultados sempre que necessário.
+
+## Segurança da Informação
+ O MySQL foi escolhido como banco de dados do projeto por ser uma ferramenta gratuita, confiável e bastante utilizada no desenvolvimento de sistemas web que aprendemos.
+Nele são armazenadas todas as informações cadastradas no Estetify, como clientes, profissionais, serviços e agendamentos. Isso permite que os dados sejam organizados e consultados sempre que necessário.
 
 ## Inteligência Artificial
 A inteligência artificial é representada como uma área da computação voltada ao desenvolvimento de sistemas capazes de realizar tarefas que simulam a inteligência humana, como análise de dados e tomada de decisões. No Estetify, sua utilização é prevista como uma funcionalidade futura,  permitindo analisar o comportamento dos usuários e recomendar serviços personalizados, proporcionando uma experiência mais eficiente e personalizada. 
