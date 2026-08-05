@@ -102,4 +102,4 @@ O cliente satisfeito reconhece os benefícios proporcionados pelo sistema, perma
 
 ## Cliente Insatisfeito
 
-O cliente insatisfeito é aquele que enfrenta dificuldades durante a utilização da plataforma, como falhas técnicas, lentidão ou ausência de funcionalidades desejadas. Nesses casos, o Estetify manterá canais de atendimento eficientes, coletará feedbacks e implementará melhorias constantes para solucionar os problemas identificados e recuperar a confiança dos usuários. 
+O cliente insatisfeito é aquele que enfrenta dificuldades durante a utilização da plataforma, como falhas técnicas, lentidão ou ausência de funcionalidades desejadas. Nesses casos, o Estetify manterá canais de atendimento eficientes, coletará feedbacks e implementará melhorias constantes para solucionar os problemas identificados e recuperar a confiança do usuário.
