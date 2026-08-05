@@ -1,4 +1,4 @@
-# Introdução
+# Introdução 
 
 ## Integrantes da Equipe
 
@@ -7,9 +7,9 @@ A equipe é composta pelos seguintes integrantes, responsáveis pelo planejament
 | Integrante | Função |
 |------------|---------|
 | Ana Lívia Carvalho Antunes  | Prototipagem e Banco de Dados |
-| Eduarda | Documentação |
-| Evelyn | Documentação |
-| Ingrid | Desenvolvimento Front-end e Back-end, Banco de dados e Gerenciamento do Projeto |
+| Eduarda Beatriz Pereira da Silva | Documentação |
+| Evelyn Nunes Carvalho | Documentação |
+| Ingrid Almeida de Oliveira | Desenvolvimento Front-end e Back-end, Banco de dados e Gerenciamento do Projeto |
 | Todas | Testes e Validação |
 
 ---
