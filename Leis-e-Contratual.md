@@ -1,4 +1,4 @@
-# Legislação e Aspectos Contratuais
+# Legislação e Contratual
 
 ## Introdução
 
