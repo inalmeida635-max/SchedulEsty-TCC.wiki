@@ -315,16 +315,26 @@ Cada tela foi projetada com foco na simplicidade, organização das informaçõe
  
 ## Tela 26.
 
+<img width="700" alt="Tela26" src="https://github.com/user-attachments/assets/50945953-be3c-4063-a987-82a31ee5a94a" />
+
 **Objetivo:** A tela de avaliações permite que o cliente registre sua opinião sobre os atendimentos recebidos, atribuindo notas e comentários que poderão ser utilizados pela clínica para acompanhar a satisfação dos usuários e promover melhorias nos serviços.
  
 ## Tela 27.
 
+
+<img width="700" alt="Tela27" src="https://github.com/user-attachments/assets/c178d085-997b-4959-8ac1-86de766a0b79" />
+
 **Objetivo:** A tela de pagamentos reúne todas as informações financeiras relacionadas aos atendimentos do cliente, permitindo consultar pagamentos realizados, valores pendentes e o histórico das transações efetuadas na clínica.
  
 ## Tela 28.
+
+<img width="700" alt="Tela28" src="https://github.com/user-attachments/assets/a093e7a8-270c-44e9-baf5-a8132bfdf48b" />
+
 **Objetivo:** A tela de fidelidade apresenta a pontuação acumulada pelo cliente e os benefícios disponíveis para utilização, incentivando sua permanência na clínica por meio de recompensas e vantagens exclusivas.
  
 ## Tela 29.
+
+<img width="700" alt="Tela29" src="https://github.com/user-attachments/assets/d2210773-0f80-40fa-8898-bf22472952eb" />
 
 **Objetivo:** A tela de perfil permite que o cliente visualize e atualize seus dados cadastrais, como telefone, e-mail e demais informações pessoais, garantindo que seus dados permaneçam sempre atualizados no sistema.
 
