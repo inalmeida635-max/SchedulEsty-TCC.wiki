@@ -286,6 +286,7 @@ Cada tela foi projetada com foco na simplicidade, organização das informaçõe
 
 **Objetivo:** A tela de configurações permite personalizar o funcionamento do sistema, possibilitando alterar informações da clínica, gerenciar usuários, definir permissões e configurar preferências gerais da plataforma.
 
+# CLIENTE
 ## Tela 22.
 
 <img width="700" alt="Tela22" src="https://github.com/user-attachments/assets/3ce9c9fb-c920-4dcc-b18b-8cc507d42318" />
@@ -294,14 +295,21 @@ Cada tela foi projetada com foco na simplicidade, organização das informaçõe
 
 ## Tela 23.
 
+<img width="700" alt="Tela23" src="https://github.com/user-attachments/assets/200e0591-0afc-478a-9371-cefa14e13d59" />
+
+<img width="700" alt="Tela23" src="https://github.com/user-attachments/assets/d6219dd8-f99e-4ca9-a6a8-bae709230fb3" />
 
 **Objetivo:** A tela de agendamento permite que o cliente escolha o procedimento desejado, selecione o profissional responsável, defina a data e visualize os horários disponíveis para realizar a marcação do atendimento de forma simples e rápida.
  
 ## Tela 24.
 
+<img width="700" alt="Tela24" src="https://github.com/user-attachments/assets/8d6cc64f-9367-4d74-9c25-df5dc8f59b1a" />
+
 **Objetivo:** A tela de meus agendamentos reúne todos os atendimentos futuros do cliente, permitindo consultar informações sobre cada procedimento e, quando permitido pela clínica, reagendar ou cancelar um horário previamente marcado.
  
 ## Tela 25.
+
+<img width="700" alt="Tela25" src="https://github.com/user-attachments/assets/dfc55351-8e63-4c2f-bb93-0cf2f4fefd82" />
 
 **Objetivo:** A tela de histórico apresenta todos os procedimentos já realizados pelo cliente, permitindo consultar datas, profissionais responsáveis, serviços executados e demais informações referentes aos atendimentos anteriores.
  
