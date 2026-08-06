@@ -66,7 +66,7 @@ Esse planejamento permite acompanhar a evolução do projeto, controlar prazos e
 
 # Viabilidade Econômica
 
-O Estetify foi planejado para ser desenvolvido utilizando ferramentas gratuitas, reduzindo significativamente os custos do projeto.
+O Estetify foi planejado para ser desenvolvido utilizando ferramentas gratuitas de desenvolvimento, exceto o pacote da Microsoft 365, que foi usado para realizar a documentação.
 
 ## Custos atuais
 
