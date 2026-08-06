@@ -55,9 +55,6 @@ O modelo conceitual corresponde á representação inicial do banco de dados, id
  O MySQL foi escolhido como banco de dados do projeto por ser uma ferramenta gratuita, confiável e bastante utilizada no desenvolvimento de sistemas web que aprendemos.
 Nele são armazenadas todas as informações cadastradas no Estetify, como clientes, profissionais, serviços e agendamentos. Isso permite que os dados sejam organizados e consultados sempre que necessário.
 
-## Segurança da Informação
- O MySQL foi escolhido como banco de dados do projeto por ser uma ferramenta gratuita, confiável e bastante utilizada no desenvolvimento de sistemas web que aprendemos.
-Nele são armazenadas todas as informações cadastradas no Estetify, como clientes, profissionais, serviços e agendamentos. Isso permite que os dados sejam organizados e consultados sempre que necessário.
 
 ## Engenharia de Software
  Durante o desenvolvimento do Estetify, aplicamos os conceitos da Engenharia de Software para organizar todas as etapas do projeto. Inicialmente, realizamos o levantamento dos requisitos para identificar as necessidades do sistema. Em seguida, planejamos as funcionalidades, desenvolvemos a modelagem, implementamos a aplicação e realizamos os testes. Seguir essas etapas foi fundamental para manter o projeto organizado, facilitar a identificação e correção de erros e garantir que o sistema atendesse às necessidades dos usuários.
