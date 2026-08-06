@@ -1,6 +1,6 @@
 # Levantamento de Requisitos
 
-## 2.2.1 – Entrevista
+## Entrevista
 
 Com o objetivo de compreender as principais necessidades dos profissionais da área da estética, foi realizada uma pesquisa de campo por meio de entrevistas com cinco profissionais atuantes em diferentes segmentos do setor. As perguntas foram elaboradas para identificar como ocorre a gestão dos atendimentos, quais dificuldades são enfrentadas no dia a dia e quais funcionalidades são consideradas essenciais em um sistema de gerenciamento. A análise das respostas permitiu levantar requisitos importantes para o desenvolvimento do Estetify, garantindo que a plataforma atendesse às necessidades reais dos futuros usuários.
 
@@ -93,7 +93,7 @@ Com o objetivo de compreender as principais necessidades dos profissionais da á
 **Conclusão das respostas:** Todos os entrevistados demonstraram interesse em utilizar um aplicativo voltado para gerenciamento estético. As principais justificativas foram a praticidade, facilidade de organização, melhor controle dos atendimentos e melhoria na qualidade dos serviços prestados aos clientes. Esse resultado reforça a viabilidade da solução proposta.
 
 
-## 2.2.2 – Questionário
+## Questionário
 
 Após a realização das entrevistas, foi aplicado um questionário a profissionais atuantes no setor da estética e beleza. O objetivo foi ampliar a coleta de informações, identificar padrões de comportamento e compreender as principais dificuldades enfrentadas na rotina de trabalho. As respostas obtidas serviram para validar as informações levantadas anteriormente e auxiliar na definição dos requisitos funcionais do Estetify.
 
