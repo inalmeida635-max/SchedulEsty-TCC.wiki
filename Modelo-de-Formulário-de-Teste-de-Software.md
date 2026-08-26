@@ -27,8 +27,7 @@ Resultado Esperado | A tela deve ser exibida corretamente, apresentando os eleme
 Resultado Obtido | A tela foi apresentada corretamente, com os elementos visuais organizados e funcionando conforme o planejado. 
 Status | *Aprovado*
 Evidências | Captura de tela da página inicial do Estetify.
-Observações | O teste teve como foco a apresentação visual da interface, verificando a organização, legibilidade e disposição dos elementos na tela. 
-
+Observações | Nenhuma.
 
 ### 2. Caso de Teste: Tela Escolha Usuário ### 
 
@@ -57,7 +56,7 @@ Resultado Esperado | O sistema deve apresentar corretamente as opções Cliente 
 Resultado Obtido | A tela foi apresentada corretamente, assim o usuário consegue selecionar o tipo de acesso desejado sendo direcionado para a tela correspondente. 
 Status | *Aprovado*
 Evidências | Vídeo da tela de escolha entre Cliente e Profissional e da tela de login acessada após a seleção. 
-Observações | O fluxo permite diferenciar os acessos de clientes e profissionais, garantindo que cada tipo de usuário seja direcionado para sua respectiva área do sistema. 
+Observações | Nenhuma.
  
 ### 3. Caso de Teste: Tela de Login do Cliente ###
  
@@ -88,4 +87,4 @@ Resultado Esperado | A tela de login deve apresentar corretamente os campos “D
 Resultado Obtido | A tela apresentou os campos de e-mail e senha e disponibilizou a opção de cadastro para novos usuários.
 Status | *Aprovado*
 Evidências | Vídeo da tela de login do cliente. 
-Observações | A tela centraliza o acesso dos clientes cadastrados e permite que novos usuários sejam direcionados para a tela de cadastro. 
+Observações | Nenhuma.
