@@ -88,3 +88,34 @@ Resultado Obtido | A tela apresentou os campos de e-mail e senha e disponibilizo
 Status | *Aprovado*
 Evidências | Vídeo da tela de login do cliente. 
 Observações | Nenhuma.
+
+### 3. Caso de Teste: Tela de Login do Cliente ###
+ 
+
+
+
+
+|Campo | Valor |
+|--------|----------------|
+Código do Teste | CT-003 
+Nome do Teste | Acessar a tela de login do cliente 
+Responsável | Ingrid Almeida 
+Data do teste | 24/08/2026 
+Versão do Sistema | v1.0 
+Módulo/Tela | Login do Cliente 
+Tipo de teste | Visual e Funcional 
+Prioridade | Alta 
+ 
+## Descrição do Cenário ##
+|Campo | Valor |
+|--------|----------------|
+Objetivo do Teste | Verificar se a tela de login do cliente é apresentada corretamente e disponibiliza os campos necessários para acesso ao sistema. 
+Explicação da tela | A tela permite que o cliente acesse sua conta informando seu e-mail e senha. Caso o usuário ainda não possua cadastro, a tela disponibiliza uma opção para realizar um novo cadastro. 
+Pré-condições | O usuário deve acessar a tela inicial do Estetify e selecionar a opção Entrar como Cliente.  
+Dados de entrada | E-mail e senha do cliente cadastrado. (No caso do vídeo: Email: inalmeida635@gmail.com; Senha: inluv21)
+Passos para execução | 1. Acessar a página inicial do Estetify / 2. Clicar na opção "Entrar". / 3. Selecionar Cliente. / 4. Verificar a apresentação dos campos de e-mail e senha. / 5. Verificar a opção de cadastro para usuários que não possuem uma conta. 
+Resultado Esperado | A tela de login deve apresentar corretamente os campos “Digite seu e-mail” e “Digite sua senha”, além da opção para que usuários sem cadastro possam realizar seu cadastro. 
+Resultado Obtido | A tela apresentou os campos de e-mail e senha e disponibilizou a opção de cadastro para novos usuários.
+Status | *Aprovado*
+Evidências | Vídeo da tela de login do cliente. 
+Observações | Nenhuma.
