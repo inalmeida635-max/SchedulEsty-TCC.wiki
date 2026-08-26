@@ -1,23 +1,19 @@
-Modelo de Formulário de Teste de Software - ESTETIFY 
-1. Caso de Teste: Tela inicial 
-Campo 
-Valor 
-Código do Teste 
-Nome do Teste 
-CT-001 
-Verificar apresentação visual da tela inicial 
-Responsável 
-Data do teste 
-Ingrid Almeida 
-24/08/2026 
-Versão do Sistema 
-Módulo/Tela 
-v1.0 
-Tela Inicial 
-Tipo de teste 
-Prioridade 
-Visual 
-Alta 
+# Modelo de Formulário de Teste de Software - ESTETIFY #
+
+###  1. Caso de Teste: Tela inicial ###
+
+|Campo | Valor |
+|--------|----------------|
+Código do Teste | CT-001 |
+Nome do Teste | Verificar apresentação visual da tela inicial |
+Responsável | Ingrid Almeida |
+Data do teste | 24/08/2026 |
+Versão do Sistema | v1.0 |
+Módulo/Tela | Tela Inicial |
+Tipo de teste | Visual |
+Prioridade | Alta |
+
+
 Descrição do Cenário 
 Campo 
 Valor 
