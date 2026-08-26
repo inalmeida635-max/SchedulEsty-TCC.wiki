@@ -1,11 +1,10 @@
 # Modelo de Formulário de Teste de Software - ESTETIFY #
 
+###  1. Caso de Teste: Tela inicial ###
+
 
 <img width="700" alt="TelaInicial" src="https://github.com/user-attachments/assets/e86dfe0c-022a-4f93-baf2-f05a7f38841d" />
 
-
-
-###  1. Caso de Teste: Tela inicial ###
 
 |Campo | Valor |
 |--------|----------------|
