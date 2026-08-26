@@ -183,4 +183,4 @@ Resultado Esperado | O sistema deve permitir que o profissional informe o dia e 
 Resultado Obtido | O profissional conseguiu acessar a tela "Meus horários", cadastrar a disponibilidade de segunda-feira das 13:00 às 17:00 e visualizar o horário corretamente na seção "Horários cadastrados".
 Status | *Aprovado*
 Evidências | Vídeo da área profissional e da tela "Meus horários", demonstrando o cadastro e a apresentação do horário cadastrado.
-Observações: Nenhuma.
+Observações: | Nenhuma.
