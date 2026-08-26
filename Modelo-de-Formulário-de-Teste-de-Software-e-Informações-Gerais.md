@@ -131,7 +131,7 @@ https://github.com/user-attachments/assets/b25f3332-e6b9-44b5-8bc5-8f1ca9a6ceae
 |Campo | Valor |
 |--------|----------------|
 Código do Teste | CT-005 
-Nome do Teste | Acessar tela de serviços do profissional 
+Nome do Teste | Cadastrar serviços do profissional 
 Responsável | Ingrid Almeida 
 Data do teste | 24/08/2026 
 Versão do Sistema | v1.0 
@@ -152,3 +152,35 @@ Resultado Obtido | O profissional conseguiu realizar o login, acessar a área in
 Status | *Aprovado*
 Evidências | Vídeo do acesso à área profissional e do cadastro do serviço, juntamente com a tela de cadastro preenchida.
 Observações | Nenhuma.
+
+
+### 6. Caso de Teste: Cadastro de Horário de Atendimento pelo Profissional ###
+
+
+https://github.com/user-attachments/assets/2f3ffc0b-5d0b-43f2-924f-59141c99d37a
+
+
+|Campo | Valor |
+|--------|----------------|
+Código do Teste | CT-006
+Nome do Teste | Cadastrar horário de atendimento do profissional
+Responsável | Ingrid Almeida 
+Data do teste | 24/08/2026 
+Versão do Sistema | v1.0 
+Módulo/Tela | Tela Horários do Profissional
+Tipo de teste | Funcional 
+Prioridade | Alta 
+
+## Descrição do Cenário ##
+|Campo | Valor |
+|--------|----------------|
+Objetivo do teste | Verificar se o profissional consegue cadastrar corretamente seus dias e horários de disponibilidade para atendimento aos clientes.
+Explicação da tela | A tela "Meus horários" permite que o profissional configure os dias da semana e os respectivos horários em que estará disponível para realizar atendimentos. Os horários cadastrados são apresentados na seção "Horários cadastrados".
+Pré-condições | O usuário deve possuir uma conta de profissional cadastrada e realizar o login como profissional para acessar a área profissional do sistema.
+Dados de entrada | Dia da semana: Segunda-feira; Horário inicial: 13:00; Horário final: 17:00.
+Passos para execução |1. Acessar a página inicial do Estetify. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área inicial do profissional. / 6. Selecionar a opção "Horários". / 7. Selecionar o dia da semana "Segunda-feira". / 8. Informar o horário inicial "13:00". / 9. Informar o horário final "17:00". / 10. Selecionar a opção "Adicionar horário". / 11. Verificar se o horário aparece na seção "Horários cadastrados".
+Resultado Esperado | O sistema deve permitir que o profissional informe o dia e os horários de atendimento e, após a confirmação, deve cadastrar a disponibilidade e apresentá-la na seção "Horários cadastrados".
+Resultado Obtido | O profissional conseguiu acessar a tela "Meus horários", cadastrar a disponibilidade de segunda-feira das 13:00 às 17:00 e visualizar o horário corretamente na seção "Horários cadastrados".
+Status | *Aprovado*
+Evidências | Vídeo da área profissional e da tela "Meus horários", demonstrando o cadastro e a apresentação do horário cadastrado.
+Observações: Nenhuma.
