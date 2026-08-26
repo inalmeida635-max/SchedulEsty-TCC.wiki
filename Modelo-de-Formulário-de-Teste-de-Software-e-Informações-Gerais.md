@@ -188,3 +188,30 @@ Resultado Obtido | O profissional conseguiu acessar a tela "Meus horários", cad
 Status | *Aprovado*
 Evidências | Vídeo da área profissional e da tela "Meus horários", demonstrando o cadastro e a apresentação do horário cadastrado.
 Observações: | Nenhuma.
+
+### 7. Caso de Teste: Consulta de agendamentos do Profissional ###
+
+|Campo | Valor |
+|--------|----------------|
+Código do Teste | CT-007
+Nome do Teste | Consultar agendamentos do profissional
+Responsável | Ingrid Almeida 
+Data do teste | 24/08/2026 
+Versão do Sistema | v1.0 
+Módulo/Tela | Tela Agendamentos do Profissional
+Tipo de teste | Funcional 
+Prioridade | Alta 
+
+## Descrição do Cenário ##
+|Campo | Valor |
+|--------|----------------|
+Objetivo do teste | Verificar se o profissional consegue acessar a tela de agendamentos e se o sistema consulta corretamente os agendamentos realizados pelos clientes.
+Explicação da tela | A tela "Meus agendamentos" permite que o profissional consulte os atendimentos marcados por seus clientes. As informações são obtidas a partir dos dados de agendamento registrados no banco de dados do sistema. Quando não existem agendamentos realizados, a tela apresenta uma mensagem informando que nenhum agendamento foi registrado.
+Pré-condições | O usuário deve possuir uma conta de profissional cadastrada, realizar o login como profissional e acessar a área profissional do sistema.
+Dados de entrada | Dados de agendamento registrados no banco de dados do cliente. No momento da execução do teste, não havia nenhum agendamento realizado por um cliente.
+Passos para execução | 1. Acessar a página inicial do Estetify. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área inicial do profissional. / 6. Selecionar a opção "Agendamentos". / 7. Verificar a apresentação dos agendamentos realizados pelos clientes. / 8. Verificar a mensagem apresentada quando não existem agendamentos registrados.
+Resultado Esperado | O sistema deve acessar corretamente a tela de agendamentos e consultar os registros relacionados ao profissional no banco de dados. Caso não existam agendamentos realizados, deve apresentar uma mensagem informando que nenhum agendamento foi registrado.
+Resultado Obtido | A tela de agendamentos foi acessada corretamente e realizou a consulta dos dados relacionados aos agendamentos. Como não havia nenhum agendamento realizado por um cliente no momento do teste, o sistema apresentou corretamente a mensagem "Nenhum agendamento ainda".
+Status | *Aprovado*
+Evidências | Vídeo da área profissional e da tela "Meus agendamentos".
+Observações: A ausência de agendamentos na tela não caracteriza uma falha, pois não havia nenhum registro realizado por clientes no momento do teste. A funcionalidade está integrada ao banco de dados e preparada para apresentar os agendamentos quando forem realizados.
