@@ -190,6 +190,10 @@ Evidências | Vídeo da área profissional e da tela "Meus horários", demonstra
 Observações: | Nenhuma.
 
 ### 7. Caso de Teste: Consulta de agendamentos do Profissional ###
+ 
+
+https://github.com/user-attachments/assets/61a3c27a-79c8-46a9-b880-8e9886aa8faa
+
 
 |Campo | Valor |
 |--------|----------------|
@@ -214,4 +218,4 @@ Resultado Esperado | O sistema deve acessar corretamente a tela de agendamentos 
 Resultado Obtido | A tela de agendamentos foi acessada corretamente e realizou a consulta dos dados relacionados aos agendamentos. Como não havia nenhum agendamento realizado por um cliente no momento do teste, o sistema apresentou corretamente a mensagem "Nenhum agendamento ainda".
 Status | *Aprovado*
 Evidências | Vídeo da área profissional e da tela "Meus agendamentos".
-Observações: A ausência de agendamentos na tela não caracteriza uma falha, pois não havia nenhum registro realizado por clientes no momento do teste. A funcionalidade está integrada ao banco de dados e preparada para apresentar os agendamentos quando forem realizados.
+Observações: | A ausência de agendamentos na tela não caracteriza uma falha, pois não havia nenhum registro realizado por clientes no momento do teste. A funcionalidade está integrada ao banco de dados e preparada para apresentar os agendamentos quando forem realizados.
