@@ -1,1 +1,1 @@
-Welcome to the Estetify-TCC wiki!
+Welcome to the SchedulEsty-wiki!
