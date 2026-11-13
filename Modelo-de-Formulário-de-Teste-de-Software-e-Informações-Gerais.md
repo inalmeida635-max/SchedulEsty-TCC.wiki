@@ -3,7 +3,7 @@
 ###  1. Caso de Teste: Tela inicial ###
 
 
-**[VÍDEO CT-001 — arrastar o arquivo CT-001.mp4 para cá]**
+<img width="700" alt="TelaInicial" src="https://github.com/user-attachments/assets/a34be458-265f-409a-9fe7-88afb8593569" />
 
 
 |Campo | Valor |
@@ -30,12 +30,14 @@ Passos para execução | 1. Acessar o sistema SchedulEsty. / 2. Observar a tela 
 Resultado Esperado | A tela deve ser exibida corretamente, apresentando os elementos visuais do sistema de forma organizada, legível e coerente com a identidade visual do SchedulEsty. 
 Resultado Obtido | A tela foi apresentada corretamente, com os elementos visuais organizados e funcionando conforme o planejado. 
 Status | *Aprovado*
-Evidências | Vídeo da tela de apresentação do SchedulEsty.
+Evidências | Captura de tela da página inicial do SchedulEsty.
 Observações | Nenhuma.
 
 ### 2. Caso de Teste: Tela Escolha Usuário ### 
 
-**[VÍDEO CT-002 — arrastar o arquivo CT-002.mp4 para cá]**
+
+https://github.com/user-attachments/assets/d6fc223b-f9bb-420c-a5b9-849b4aa3696f
+
 
 |Campo | Valor |
 |--------|----------------| 
@@ -65,7 +67,9 @@ Observações | Nenhuma.
 ### 3. Caso de Teste: Tela de Login do Cliente ###
  
 
-**[VÍDEO CT-003 — arrastar o arquivo CT-003.mp4 para cá]**
+
+https://github.com/user-attachments/assets/f7653a5d-e027-4b9b-9222-57148c22b508
+
 
 
 |Campo | Valor |
@@ -96,7 +100,9 @@ Observações | Nenhuma.
 ### 4. Caso de Teste: Tela de Login do Profissional ###
  
 
-**[VÍDEO CT-004 — arrastar o arquivo CT-004.mp4 para cá]**
+
+https://github.com/user-attachments/assets/3e19c569-27ed-4251-9d2a-ed168715088c
+
 
 
 
@@ -129,7 +135,9 @@ Observações | Nenhuma.
 ### 5. Caso de Teste: Tela de Serviços Profissional ###
  
 
-**[VÍDEO CT-005 — arrastar o arquivo CT-005.mp4 para cá]**
+
+https://github.com/user-attachments/assets/67cf16e9-18df-4ac8-b95a-728650dd837f
+
 
 
 |Campo | Valor |
@@ -161,7 +169,9 @@ Observações | Nenhuma.
 ### 6. Caso de Teste: Cadastro de Horário de Atendimento pelo Profissional ###
 
 
-**[VÍDEO CT-006 — arrastar o arquivo CT-006.mp4 para cá]**
+
+https://github.com/user-attachments/assets/6cc7c5c7-f5ae-4d1c-939c-e5f4d6d40e2d
+
 
 
 |Campo | Valor |
@@ -192,7 +202,9 @@ Observações: | Nenhuma.
 ### 7. Caso de Teste: Consulta de agendamentos do Profissional ###
  
 
-**[VÍDEO CT-007 — arrastar o arquivo CT-007.mp4 para cá]**
+
+https://github.com/user-attachments/assets/936d4736-45fd-4fb7-ad58-d9448576db66
+
 
 
 |Campo | Valor |
