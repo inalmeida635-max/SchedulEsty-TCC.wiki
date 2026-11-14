@@ -157,7 +157,7 @@
 | Resultado Esperado | O sistema deve receber a solicitação, enviar um e-mail com o link de redefinição e permitir que o usuário cadastre uma nova senha para acessar sua conta. |
 | Resultado Obtido | A recuperação de senha foi realizada com sucesso. O sistema enviou o e-mail com o link de redefinição, permitindo cadastrar uma nova senha. |
 | Status | **Aprovado**|
-| Evidências | Vídeo |
+| Evidências | Captura de tela |
 | Observações | A funcionalidade atende tanto clientes quanto profissionais, utilizando o mesmo procedimento de recuperação de senha. |
 
 # 6. Caso de Teste: Login do cliente
