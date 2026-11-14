@@ -91,7 +91,7 @@
 | Resultado Obtido | O cliente recebeu o e-mail de confirmação no celular e realizou o procedimento de validação do endereço eletrônico por meio da mensagem enviada pelo sistema. |
 | Status | **Aprovado** |
 | Evidências | Captura da tela do e-mail |
-| Observações | Este caso de teste complementa o CT-002, referente ao cadastro de cliente, verificando especificamente a funcionalidade de confirmação do endereço de e-mail. Este mesmo teste de verificação de e-mail vale tanto para o cadastro do cliente, quanto para o do profissional. |
+| Observações | Este caso de teste complementa o CT-002, referente ao cadastro de cliente, verificando especificamente a funcionalidade de confirmação do endereço de e-mail. |
 
 
 # 4. Caso de Teste: Cadastro de Profissional
@@ -121,3 +121,32 @@
 | Status | **Aprovado** |
 | Evidências | Vídeo |
 | Observações | A confirmação do endereço de e-mail segue o mesmo procedimento utilizado no cadastro de cliente, já documentado no CT-003, não sendo necessário criar um caso de teste separado para essa funcionalidade. |
+
+
+# 5. Caso de Teste: Tela de Login do Cliente
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-005 |
+| Nome do Teste | Acessar a tela de login do cliente |
+| Responsável | Ingrid Almeida |
+| Data do teste | 14/11/2026 |
+| Versão do Sistema | v2.0 |
+| Módulo/Tela | Login do Cliente |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se a tela de login do cliente é apresentada corretamente e disponibiliza os campos e opções necessários para acessar a plataforma. |
+| Explicação da tela | A tela permite que clientes cadastrados acessem suas contas no SchedulEsty por meio do preenchimento do e-mail e da senha. Também disponibiliza a opção "Esqueci minha senha", para recuperação de acesso, a opção "Cadastre-se", para novos usuários, e a opção "Voltar", para retornar à tela anterior. |
+| Pré-condições | O usuário deve acessar a página inicial do SchedulEsty e selecionar a opção "Sou cliente". |
+| Dados de entrada | E-mail e senha de uma conta de cliente previamente cadastrada. |
+| Passos para execução | 1. Acessar a página inicial do SchedulEsty. / 2. Selecionar a opção "Sou cliente". / 3. Aguardar o carregamento da tela de login. / 4. Verificar a apresentação do campo "E-mail". / 5. Verificar a apresentação do campo "Senha". / 6. Verificar a opção "Entrar". / 7. Verificar a opção "Esqueci minha senha". / 8. Verificar o link "Cadastre-se". / 9. Verificar a opção "Voltar". |
+| Resultado Esperado | A tela deve apresentar corretamente os campos de e-mail e senha, o botão "Entrar" e as opções de recuperação de senha, cadastro de novos usuários e retorno à página anterior. |
+| Resultado Obtido | A tela de login do cliente foi apresentada corretamente, exibindo os campos de e-mail e senha, o botão "Entrar", a opção "Esqueci minha senha", o link "Cadastre-se" e a opção "Voltar". |
+| Status | **Aprovado** |
+| Evidências | Vídeo |
+| Observações | Nenhuma |
