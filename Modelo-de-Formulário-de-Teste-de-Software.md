@@ -1,5 +1,6 @@
+# Caso de Testes SchedulEsty 
 
-# 1. Caso de Teste: Tela Inicial – Seleção de Tipo de Acesso
+## 1. Caso de Teste: Tela Inicial – Seleção de Tipo de Acesso
 
 | Campo | Valor |
 |--------|----------------|
@@ -12,7 +13,7 @@
 | Tipo de teste | Visual e Funcional |
 | Prioridade | Alta |
 
-## Descrição do Cenário
+### Descrição do Cenário
 
 | Campo | Valor |
 |--------|----------------|
