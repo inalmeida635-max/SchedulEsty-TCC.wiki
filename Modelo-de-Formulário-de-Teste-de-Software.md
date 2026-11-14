@@ -124,6 +124,16 @@
 
 # 5. Caso de Teste: Recuperação e Redefinição de Senha
 
+**Imagem 3: E-mail de redefinição recebido:**
+<img src="https://github.com/user-attachments/assets/683823bc-5dbd-4164-82cf-f4b2197c8a29" width="400"/> 
+
+**Imagem 4: Redefinição da senha:**
+<img src="https://github.com/user-attachments/assets/37f5d67c-adbd-4dba-a2b3-5cedffe18357" width="400"/> 
+
+**Imagem 5: Confirmação da senha:**
+<img src="https://github.com/user-attachments/assets/b40b659a-2f05-41da-ba6f-ea5acc03f766" width="400"/> 
+
+
 | Campo | Valor |
 |--------|----------------|
 | Código do Teste | CT-005 |
@@ -322,3 +332,61 @@
 | **Status** | **Aprovado** |
 | **Evidências** | Captura de tela|
 | **Observações** | Nenhuma |
+
+
+# 12. Caso de Teste: Programa de fidelidade do cliente
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-012 |
+| **Nome do Teste** | Programa de fidelidade do cliente |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 14/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Fidelidade |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o cliente consegue consultar seus pontos acumulados, sua categoria no programa de fidelidade e os benefícios correspondentes. |
+| **Explicação da tela** | A tela apresenta a quantidade total de pontos do cliente, sua categoria atual no programa de fidelidade, o benefício de desconto correspondente e uma barra de progresso que indica quantos pontos faltam para alcançar a próxima categoria. |
+| **Pré-condições** | O cliente deve estar conectado à sua conta e possuir cadastro no programa de fidelidade. |
+| **Dados de entrada** | Não se aplica. |
+| **Passos para execução** | 1. Acessar a conta do cliente. / 2. Abrir a seção "Fidelidade". / 3. Verificar a quantidade total de pontos. / 4. Conferir a categoria atual e o benefício correspondente. / 5. Verificar a barra de progresso para a próxima categoria. |
+| **Resultado Esperado** | O sistema deve apresentar corretamente a pontuação acumulada, a categoria do cliente, os benefícios disponíveis e o progresso necessário para alcançar o próximo nível. |
+| **Resultado Obtido** | A tela de fidelidade foi exibida com sucesso, apresentando a pontuação total, a categoria Bronze, o benefício de 5% de desconto e o progresso para alcançar a categoria Prata. |
+| **Status** | **Aprovado** |
+| **Evidências** | Captura de tela |
+| **Observações** | Nenhuma |
+
+
+# 13. Caso de Teste: Perfil do cliente
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-013 |
+| **Nome do Teste** | Perfil do cliente |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 14/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Meu perfil |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o cliente consegue visualizar e atualizar seus dados pessoais e preencher sua ficha de saúde. |
+| **Explicação da tela** | A área de perfil permite visualizar e editar informações pessoais, como foto, nome, telefone e data de nascimento. Também apresenta a opção de redefinição de senha e a ficha de saúde (anamnese), com campos para registrar informações importantes para a realização dos atendimentos. |
+| **Pré-condições** | O cliente deve estar conectado à sua conta. |
+| **Dados de entrada** | Dados pessoais atualizados e informações da ficha de saúde, como alergias, condições de pele, medicamentos em uso, cirurgias ou procedimentos recentes e observações gerais. |
+| **Passos para execução** | 1. Acessar a conta do cliente. / 2. Abrir a seção "Meu perfil". / 3. Verificar os dados pessoais apresentados. / 4. Verificar a opção de alteração da foto. / 5. Conferir a opção de redefinição de senha. / 6. Preencher ou atualizar as informações da ficha de saúde. / 7. Clicar em "Salvar ficha". / 8. Verificar a opção "Salvar alterações" dos dados pessoais. |
+| **Resultado Esperado** | O sistema deve permitir visualizar e atualizar os dados pessoais do cliente, além de preencher e salvar as informações da ficha de saúde. |
+| **Resultado Obtido** | A área de perfil foi exibida corretamente, permitindo visualizar e atualizar os dados pessoais, acessar a opção de redefinição de senha e preencher e salvar as informações da ficha de saúde. |
+| **Status** | **Aprovado** |
+| **Evidências** | Vídeo |
+| **Observações** | A funcionalidade de exclusão de conta ainda não está disponível no sistema, sendo considerada um plano de implementação futura. |
