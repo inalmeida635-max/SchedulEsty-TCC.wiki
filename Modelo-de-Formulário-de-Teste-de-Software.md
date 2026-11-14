@@ -57,3 +57,32 @@
 | Status | **Aprovado** |
 | Evidências | Vídeo |
 | Observações | A confirmação do endereço de e-mail será documentada separadamente no caso de teste CT-003. |
+
+
+# 3. Caso de Teste: Confirmação de E-mail do Cliente
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-003 |
+| Nome do Teste | Confirmar endereço de e-mail do cliente |
+| Responsável | Ingrid Almeida |
+| Data do teste | 14/11/2026 |
+| Versão do Sistema | v2.0 |
+| Módulo/Tela | Confirmação de E-mail |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se o sistema envia corretamente um e-mail de confirmação após o cadastro do cliente e se permite validar o endereço eletrônico informado. |
+| Explicação da tela | Após a realização do cadastro como cliente, o sistema encaminha um e-mail para o endereço eletrônico informado. O usuário deve acessar sua caixa de entrada pelo celular e utilizar a opção de confirmação disponibilizada na mensagem para validar seu e-mail. |
+| Pré-condições | O usuário deve ter realizado o cadastro como cliente no SchedulEsty e informado um endereço de e-mail válido. |
+| Dados de entrada | Endereço de e-mail utilizado no cadastro do cliente e mensagem de confirmação recebida na caixa de entrada. |
+| Passos para execução | 1. Realizar o cadastro como cliente no SchedulEsty. / 2. Aguardar o envio do e-mail de confirmação. / 3. Acessar a caixa de entrada do e-mail pelo celular. / 4. Localizar a mensagem enviada pelo SchedulEsty. / 5. Abrir o e-mail recebido. / 6. Selecionar o link ou botão de confirmação disponibilizado na mensagem. / 7. Verificar a resposta apresentada pelo sistema após a confirmação. |
+| Resultado Esperado | O sistema deve encaminhar corretamente o e-mail de confirmação ao endereço informado pelo cliente. Após acessar o link ou botão de confirmação, o endereço eletrônico deve ser validado pelo sistema. |
+| Resultado Obtido | O cliente recebeu o e-mail de confirmação no celular e realizou o procedimento de validação do endereço eletrônico por meio da mensagem enviada pelo sistema. |
+| Status | **Aprovado** |
+| Evidências | Vídeo demonstrando o recebimento do e-mail no celular e o procedimento de confirmação do endereço eletrônico. |
+| Observações | Este caso de teste complementa o CT-002, referente ao cadastro de cliente, verificando especificamente a funcionalidade de confirmação do endereço de e-mail. Este mesmo teste de verificação de e-mail vale tanto para o cadastro do cliente, quanto para o do profissional. |
