@@ -26,4 +26,4 @@
 | Resultado Obtido | A tela inicial foi apresentada corretamente, exibindo o logotipo SchedulEsty, o slogan "Agendamentos de estética, do jeito simples", as opções "Sou cliente" e "Sou profissional", além dos links para cadastro de novos usuários. |
 | Status | **Aprovado** |
 | Evidências | Captura de tela |
-| Observações | Nenhuma|
+| Observações | Nenhuma |
