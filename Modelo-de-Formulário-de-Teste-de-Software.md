@@ -150,4 +150,146 @@
 | Evidências | Vídeo |
 | Observações | A funcionalidade atende tanto clientes quanto profissionais, utilizando o mesmo procedimento de recuperação de senha. |
 
+# CT-006 – Login do cliente
 
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-006 |
+| **Nome do Teste** | Login do cliente |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 14/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Login do cliente |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Alta |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o cliente consegue acessar sua conta utilizando e-mail e senha cadastrados. |
+| **Explicação da tela** | A tela de login do cliente permite que usuários cadastrados acessem suas contas por meio dos campos de e-mail e senha. |
+| **Pré-condições** | O cliente deve possuir uma conta cadastrada e com e-mail confirmado. |
+| **Dados de entrada** | E-mail cadastrado e senha correspondente. |
+| **Passos para execução** | 1. Acessar a tela de login do cliente. / 2. Preencher o campo de e-mail. / 3. Preencher o campo de senha. / 4. Clicar no botão de entrar. |
+| **Resultado Esperado** | O sistema deve validar as credenciais e permitir o acesso à área do cliente. |
+| **Resultado Obtido** | O login foi realizado com sucesso. O sistema validou o e-mail e a senha informados e permitiu o acesso à área do cliente, conforme esperado. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela |
+| **Observações** | Nenhuma|
+
+
+# CT-007 – Tela de explorar serviços
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-007 |
+| **Nome do Teste** | Explorar serviços |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 14/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Explorar serviços |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Alta |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o cliente consegue visualizar e explorar os estabelecimentos e profissionais disponíveis na plataforma. |
+| **Explicação da tela** | A tela apresenta uma área de busca para localizar estabelecimentos ou profissionais, além de cartões com informações como nome, tipo de profissional, especialidade, quantidade de serviços e avaliações. |
+| **Pré-condições** | O cliente deve estar conectado à sua conta. |
+| **Dados de entrada** | Não se aplica. |
+| **Passos para execução** | 1. Acessar a conta do cliente. / 2. Abrir a tela de explorar serviços. / 3. Verificar a exibição da barra de pesquisa. / 4. Verificar os cartões dos estabelecimentos e profissionais disponíveis. / 5. Conferir as informações apresentadas em cada cartão. |
+| **Resultado Esperado** | O sistema deve apresentar corretamente os estabelecimentos e profissionais disponíveis, exibindo suas informações e avaliações. |
+| **Resultado Obtido** | A tela de explorar serviços foi exibida com sucesso, apresentando a barra de pesquisa e os cartões dos profissionais, com suas respectivas informações e avaliações. |
+| **Status** | Aprovado |
+| **Evidências** | Vídeo |
+| **Observações** | Nenhuma |
+
+
+# CT-008 – Tela de Meus Agendamentos do cliente
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-008 |
+| **Nome do Teste** | Tela de Meus Agendamentos do cliente |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 14/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Meus agendamentos |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o cliente consegue visualizar seus agendamentos e consultar as informações de cada atendimento. |
+| **Explicação da tela** | A tela apresenta a seção "Meus agendamentos", com os próximos horários organizados em uma tabela contendo profissional, serviço, data, horário, status do agendamento e opção para cancelamento. |
+| **Pré-condições** | O cliente deve estar conectado à sua conta e possuir agendamentos registrados. |
+| **Dados de entrada** | Não se aplica. |
+| **Passos para execução** | 1. Acessar a conta do cliente. / 2. Abrir a seção "Meus agendamentos". / 3. Verificar os agendamentos exibidos. / 4. Conferir as informações de profissional, serviço, data, horário e status. / 5. Verificar a disponibilidade da opção de cancelamento. |
+| **Resultado Esperado** | O sistema deve exibir corretamente os agendamentos do cliente, apresentando todas as informações correspondentes e a opção de cancelamento. |
+| **Resultado Obtido** | Os agendamentos foram exibidos com sucesso, apresentando as informações do profissional, serviço, data, horário, status e opção de cancelamento. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela|
+| **Observações** | Nenhuma |
+
+
+# CT-009 – Histórico de agendamentos do cliente
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-009 |
+| **Nome do Teste** | Histórico de agendamentos do cliente |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 14/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Histórico de agendamentos |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o cliente consegue consultar o histórico de seus agendamentos anteriores. |
+| **Explicação da tela** | A tela apresenta exclusivamente os agendamentos anteriores do cliente, exibindo o nome do profissional, serviço, data, horário e status de cada atendimento, como cancelado ou concluído. Nos atendimentos concluídos, também é disponibilizada a opção de avaliação. |
+| **Pré-condições** | O cliente deve estar conectado à sua conta e possuir agendamentos anteriores registrados. |
+| **Dados de entrada** | Não se aplica. |
+| **Passos para execução** | 1. Acessar a conta do cliente. / 2. Abrir a tela de histórico de agendamentos. / 3. Verificar os registros apresentados. / 4. Conferir as informações de cada agendamento e seus respectivos status. / 5. Verificar a opção de avaliação nos atendimentos concluídos. |
+| **Resultado Esperado** | O sistema deve exibir corretamente o histórico de agendamentos do cliente, apresentando as informações dos atendimentos anteriores, seus respectivos status e a opção de avaliação para os atendimentos concluídos. |
+| **Resultado Obtido** | O histórico foi exibido com sucesso, apresentando os agendamentos anteriores, suas informações, os status de cancelado e concluído e a opção de avaliação nos atendimentos concluídos. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela da tela de histórico de agendamentos. |
+| **Observações** | Nenhuma |
+
+
+# CT-010 – Avaliação de atendimento pelo cliente
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-010 |
+| **Nome do Teste** | Avaliação de atendimento pelo cliente |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 14/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Avaliação de atendimento |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o cliente consegue avaliar um atendimento realizado. |
+| **Explicação da tela** | A funcionalidade permite que o cliente registre sua experiência com o atendimento por meio de um comentário escrito e de uma classificação por estrelas. |
+| **Pré-condições** | O cliente deve estar conectado à sua conta e possuir um atendimento concluído ainda não avaliado. |
+| **Dados de entrada** | Comentário sobre o atendimento e classificação por estrelas. |
+| **Passos para execução** | 1. Acessar o histórico de agendamentos. / 2. Localizar um atendimento concluído. / 3. Clicar no botão "Avaliar". / 4. Escrever um comentário sobre a experiência. / 5. Selecionar as estrelas correspondentes à avaliação. / 6. Confirmar o envio. |
+| **Resultado Esperado** | O sistema deve registrar o comentário e a classificação por estrelas, identificando o atendimento como avaliado. |
+| **Resultado Obtido** | A avaliação foi realizada com sucesso, registrando o comentário e a classificação por estrelas. O atendimento passou a apresentar o status "Avaliado". |
+| **Status** | Aprovado |
+| **Evidências** | Vídeo |
+| **Observações** | Nenhuma |
