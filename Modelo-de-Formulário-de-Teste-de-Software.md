@@ -61,6 +61,18 @@
 
 # 3. Caso de Teste: Confirmação de E-mail do Cliente
 
+
+**Imagem 1 – E-mail de confirmação recebido:**
+
+![E-mail recebido]
+<img width="1080" height="2305" alt="1000299459" src="https://github.com/user-attachments/assets/0f821e77-ac17-4a3d-9cbe-c188403427aa" />
+
+**Imagem 2 – Confirmação do e-mail:**
+
+![E-mail confirmado]
+<img width="1080" height="2325" alt="1000299460" src="https://github.com/user-attachments/assets/ee7ba4bd-5b2c-4db7-bdd4-4eda4552ba45" />
+
+
 | Campo | Valor |
 |--------|----------------|
 | Código do Teste | CT-003 |
@@ -84,5 +96,5 @@
 | Resultado Esperado | O sistema deve encaminhar corretamente o e-mail de confirmação ao endereço informado pelo cliente. Após acessar o link ou botão de confirmação, o endereço eletrônico deve ser validado pelo sistema. |
 | Resultado Obtido | O cliente recebeu o e-mail de confirmação no celular e realizou o procedimento de validação do endereço eletrônico por meio da mensagem enviada pelo sistema. |
 | Status | **Aprovado** |
-| Evidências | Vídeo demonstrando o recebimento do e-mail no celular e o procedimento de confirmação do endereço eletrônico. |
+| Evidências | Captura da tela do e-mail |
 | Observações | Este caso de teste complementa o CT-002, referente ao cadastro de cliente, verificando especificamente a funcionalidade de confirmação do endereço de e-mail. Este mesmo teste de verificação de e-mail vale tanto para o cadastro do cliente, quanto para o do profissional. |
