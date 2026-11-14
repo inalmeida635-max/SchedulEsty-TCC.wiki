@@ -62,16 +62,11 @@
 # 3. Caso de Teste: Confirmação de E-mail do Cliente
 
 
-**Imagem 1 – E-mail de confirmação recebido:**
-
-![E-mail recebido]
+**Imagem 1: E-mail de confirmação recebido:**
 <img src="https://github.com/user-attachments/assets/0f821e77-ac17-4a3d-9cbe-c188403427aa" width="400"/>
 
-**Imagem 2 – Confirmação do e-mail:**
-
-![E-mail confirmado]
-<img width="1080" height="2325" alt="1000299460" src="https://github.com/user-attachments/assets/ee7ba4bd-5b2c-4db7-bdd4-4eda4552ba45" />
-
+**Imagem 2: Confirmação do e-mail:**
+<img src="https://github.com/user-attachments/assets/ee7ba4bd-5b2c-4db7-bdd4-4eda4552ba45" width="400"/>
 
 | Campo | Valor |
 |--------|----------------|
