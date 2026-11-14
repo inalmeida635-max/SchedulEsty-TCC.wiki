@@ -59,8 +59,7 @@
 | Observações | A confirmação do endereço de e-mail será documentada separadamente no caso de teste CT-003. |
 
 
-# 3. Caso de Teste: Confirmação de E-mail do Cliente
-
+# 3. Caso de Teste: Confirmação de E-mail
 
 **Imagem 1: E-mail de confirmação recebido:**
 <img src="https://github.com/user-attachments/assets/0f821e77-ac17-4a3d-9cbe-c188403427aa" width="400"/>
@@ -93,3 +92,32 @@
 | Status | **Aprovado** |
 | Evidências | Captura da tela do e-mail |
 | Observações | Este caso de teste complementa o CT-002, referente ao cadastro de cliente, verificando especificamente a funcionalidade de confirmação do endereço de e-mail. Este mesmo teste de verificação de e-mail vale tanto para o cadastro do cliente, quanto para o do profissional. |
+
+
+# 4. Caso de Teste: Cadastro de Profissional
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-004 |
+| Nome do Teste | Realizar cadastro como profissional |
+| Responsável | Ingrid Almeida |
+| Data do teste | 14/11/2026 |
+| Versão do Sistema | v2.0 |
+| Módulo/Tela | Cadastro de Profissional |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se um novo usuário consegue realizar seu cadastro como profissional, preenchendo corretamente todas as informações solicitadas pelo sistema. |
+| Explicação da tela | A tela de cadastro permite que profissionais criem uma conta na plataforma SchedulEsty, informando seus dados pessoais, informações do estabelecimento e especialidade de atuação, além de definir uma senha para acessar o sistema. Após o envio do cadastro, o sistema encaminha um e-mail para confirmação do endereço eletrônico informado. |
+| Pré-condições | O usuário deve acessar a página inicial do SchedulEsty e selecionar a opção de cadastro como profissional. |
+| Dados de entrada | Nome completo, e-mail, nome da empresa/estabelecimento, especialidade, senha e confirmação de senha. |
+| Passos para execução | 1. Acessar a página inicial do SchedulEsty. / 2. Selecionar a opção "Cadastre-se como profissional". / 3. Acessar o formulário de cadastro. / 4. Preencher o campo de nome completo. / 5. Informar o endereço de e-mail. / 6. Preencher o nome da empresa ou estabelecimento. / 7. Informar a especialidade profissional. / 8. Criar uma senha. / 9. Confirmar a senha no campo correspondente. / 10. Enviar o formulário de cadastro. / 11. Verificar a resposta apresentada pelo sistema após o envio. / 12. Acessar o e-mail informado e realizar a confirmação do endereço eletrônico, seguindo o mesmo procedimento utilizado no cadastro de cliente (CT-003). |
+| Resultado Esperado | O sistema deve permitir o preenchimento dos campos obrigatórios e realizar o cadastro do profissional após o envio das informações. Também deve encaminhar um e-mail para o endereço informado, permitindo a confirmação do cadastro por meio do mesmo processo utilizado para clientes. |
+| Resultado Obtido | O cadastro foi realizado com sucesso por meio do preenchimento dos dados pessoais, informações do estabelecimento, especialidade e dados de acesso. O sistema também encaminhou o e-mail de confirmação, seguindo o mesmo funcionamento apresentado no cadastro de cliente. |
+| Status | **Aprovado** |
+| Evidências | Vídeo |
+| Observações | A confirmação do endereço de e-mail segue o mesmo procedimento utilizado no cadastro de cliente, já documentado no CT-003, não sendo necessário criar um caso de teste separado para essa funcionalidade. |
