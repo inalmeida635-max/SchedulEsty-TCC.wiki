@@ -25,5 +25,5 @@
 | Resultado Esperado | O sistema deve apresentar corretamente a tela inicial, com sua identidade visual, as opções de acesso para clientes e profissionais e os respectivos links de cadastro, permitindo que o usuário escolha como deseja utilizar a plataforma. |
 | Resultado Obtido | A tela inicial foi apresentada corretamente, exibindo o logotipo SchedulEsty, o slogan "Agendamentos de estética, do jeito simples", as opções "Sou cliente" e "Sou profissional", além dos links para cadastro de novos usuários. |
 | Status | **Aprovado** |
-| Evidências | Captura de tela da página inicial do SchedulEsty, demonstrando as opções de acesso e cadastro. |
-| Observações | A tela inicial apresenta as duas modalidades de acesso ao sistema, permitindo que clientes e profissionais sigam para as respectivas áreas da plataforma. |
+| Evidências | Captura de tela |
+| Observações | Nenhuma|
