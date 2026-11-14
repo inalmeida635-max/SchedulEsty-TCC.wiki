@@ -27,3 +27,33 @@
 | Status | **Aprovado** |
 | Evidências | Captura de tela |
 | Observações | Nenhuma |
+
+
+
+# 2. Caso de Teste: Cadastro de Cliente
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-002 |
+| Nome do Teste | Realizar cadastro como cliente |
+| Responsável | Ingrid Almeida |
+| Data do teste | 14/11/2026 |
+| Versão do Sistema | Não identificada |
+| Módulo/Tela | Cadastro de Cliente |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se um novo usuário consegue realizar seu cadastro como cliente, preenchendo corretamente todas as informações solicitadas pelo sistema. |
+| Explicação da tela | A tela de cadastro permite que novos usuários criem uma conta na plataforma SchedulEsty, informando seus dados pessoais e criando uma senha para acessar o sistema. Após o envio do cadastro, o sistema encaminha um e-mail para confirmação do endereço eletrônico informado. |
+| Pré-condições | O usuário deve acessar a página inicial do SchedulEsty e selecionar a opção de cadastro como cliente. |
+| Dados de entrada | Nome completo, e-mail, telefone, data de nascimento, senha e confirmação de senha. |
+| Passos para execução | 1. Acessar a página inicial do SchedulEsty. / 2. Selecionar a opção "Cadastre-se como cliente". / 3. Acessar o formulário de cadastro. / 4. Preencher o campo de nome completo. / 5. Informar o endereço de e-mail. / 6. Preencher o número de telefone. / 7. Informar a data de nascimento. / 8. Criar uma senha. / 9. Confirmar a senha no campo correspondente. / 10. Enviar o formulário de cadastro. / 11. Verificar a resposta apresentada pelo sistema após o envio. |
+| Resultado Esperado | O sistema deve permitir o preenchimento de todos os campos obrigatórios e realizar o cadastro do cliente após o envio das informações. Também deve encaminhar um e-mail para o endereço informado, solicitando a confirmação do cadastro. |
+| Resultado Obtido | O cadastro foi realizado por meio do preenchimento dos dados pessoais e das informações de acesso solicitadas pelo sistema. Após o envio, foi encaminhado um e-mail ao endereço eletrônico informado para confirmação. |
+| Status | **Aprovado** |
+| Evidências | Vídeo. |
+| Observações | A confirmação do endereço de e-mail será documentada separadamente no caso de teste CT-003. |
