@@ -65,7 +65,7 @@
 **Imagem 1 – E-mail de confirmação recebido:**
 
 ![E-mail recebido]
-<img width="1080" height="2305" alt="1000299459" src="https://github.com/user-attachments/assets/0f821e77-ac17-4a3d-9cbe-c188403427aa" />
+<img src="https://github.com/user-attachments/assets/0f821e77-ac17-4a3d-9cbe-c188403427aa" width="400"/>
 
 **Imagem 2 – Confirmação do e-mail:**
 
