@@ -7,7 +7,7 @@
 | Nome do Teste | Acessar a tela inicial e selecionar tipo de usuário |
 | Responsável | Ingrid Almeida |
 | Data do teste | 14/11/2026 |
-| Versão do Sistema | Não identificada |
+| Versão do Sistema | v2.0 |
 | Módulo/Tela | Tela Inicial |
 | Tipo de teste | Visual e Funcional |
 | Prioridade | Alta |
