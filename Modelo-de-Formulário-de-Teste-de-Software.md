@@ -38,7 +38,7 @@
 | Nome do Teste | Realizar cadastro como cliente |
 | Responsável | Ingrid Almeida |
 | Data do teste | 14/11/2026 |
-| Versão do Sistema | Não identificada |
+| Versão do Sistema | v2.0 |
 | Módulo/Tela | Cadastro de Cliente |
 | Tipo de teste | Visual e Funcional |
 | Prioridade | Alta |
@@ -55,5 +55,5 @@
 | Resultado Esperado | O sistema deve permitir o preenchimento de todos os campos obrigatórios e realizar o cadastro do cliente após o envio das informações. Também deve encaminhar um e-mail para o endereço informado, solicitando a confirmação do cadastro. |
 | Resultado Obtido | O cadastro foi realizado por meio do preenchimento dos dados pessoais e das informações de acesso solicitadas pelo sistema. Após o envio, foi encaminhado um e-mail ao endereço eletrônico informado para confirmação. |
 | Status | **Aprovado** |
-| Evidências | Vídeo. |
+| Evidências | Vídeo |
 | Observações | A confirmação do endereço de e-mail será documentada separadamente no caso de teste CT-003. |
