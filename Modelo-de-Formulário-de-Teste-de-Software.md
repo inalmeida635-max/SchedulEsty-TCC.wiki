@@ -8,7 +8,7 @@
 | Responsável | Ingrid Almeida |
 | Data do teste | 14/11/2026 |
 | Versão do Sistema | v2.0 |
-| Módulo/Tela | Tela Inicial |
+| Tela | Tela Inicial |
 | Tipo de teste | Visual e Funcional |
 | Prioridade | Alta |
 
