@@ -150,7 +150,7 @@
 | Evidências | Vídeo |
 | Observações | A funcionalidade atende tanto clientes quanto profissionais, utilizando o mesmo procedimento de recuperação de senha. |
 
-# CT-006 – Login do cliente
+# 6. Caso de Teste: Login do cliente
 
 | Campo | Informação |
 |---|---|
@@ -179,7 +179,7 @@
 | **Observações** | Nenhuma|
 
 
-# CT-007 – Tela de explorar serviços
+# 7. Caso de Teste: Tela de explorar serviços
 
 | Campo | Informação |
 |---|---|
@@ -208,7 +208,7 @@
 | **Observações** | Nenhuma |
 
 
-# CT-008 – Tela de Meus Agendamentos do cliente
+# 8. Caso de Teste: Tela de Meus Agendamentos do cliente
 
 | Campo | Informação |
 |---|---|
@@ -237,7 +237,7 @@
 | **Observações** | Nenhuma |
 
 
-# CT-009 – Histórico de agendamentos do cliente
+# 9. Caso de teste: Histórico de agendamentos do cliente
 
 | Campo | Informação |
 |---|---|
@@ -266,7 +266,7 @@
 | **Observações** | Nenhuma |
 
 
-# CT-010 – Avaliação de atendimento pelo cliente
+# 10. Caso de Teste: Avaliação de atendimento pelo cliente
 
 | Campo | Informação |
 |---|---|
