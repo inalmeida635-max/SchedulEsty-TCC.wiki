@@ -1,6 +1,9 @@
 # Caso de Testes SchedulEsty 
 
-## 1. Caso de Teste: Tela Inicial – Seleção de Tipo de Acesso
+# 1. Caso de Teste: Tela Inicial – Seleção de Tipo de Acesso
+
+<img src="https://github.com/user-attachments/assets/2674fafc-dffb-43d3-ad3e-ed374185a15a" width="700">
+
 
 | Campo | Valor |
 |--------|----------------|
@@ -32,6 +35,10 @@
 
 # 2. Caso de Teste: Cadastro de Cliente
 
+
+https://github.com/user-attachments/assets/3b7014ce-596a-4239-8bb7-3b631e37aff8
+
+
 | Campo | Valor |
 |--------|----------------|
 | Código do Teste | CT-002 |
@@ -61,6 +68,10 @@
 
 # 3. Caso de Teste: Cadastro de Profissional
 
+
+https://github.com/user-attachments/assets/e162c572-f32b-4515-909a-77bcc3a6a4b1
+
+
 | Campo | Valor |
 |--------|----------------|
 | Código do Teste | CT-003 |
@@ -84,7 +95,7 @@
 | Resultado Esperado | O sistema deve permitir o preenchimento dos campos obrigatórios e realizar corretamente o cadastro do profissional. |
 | Resultado Obtido | O cadastro foi realizado com sucesso por meio do preenchimento dos dados pessoais, informações do estabelecimento, especialidade e dados de acesso. |
 | Status | **Aprovado** |
-| Evidências | Vídeo demonstrando o preenchimento dos campos e a realização do cadastro como profissional. |
+| Evidências | Vídeo |
 | Observações | A confirmação do endereço de e-mail será documentada separadamente no CT-004, contemplando clientes e profissionais. |
 
 # 4. Caso de Teste: Confirmação de E-mail
@@ -167,6 +178,8 @@
 
 # 6. Caso de Teste: Login do cliente
 
+<img src="https://github.com/user-attachments/assets/78261b76-5097-487d-a788-3d53e15eb269" width="700">
+
 | Campo | Informação |
 |---|---|
 | **Código do Teste** | CT-006 |
@@ -195,6 +208,10 @@
 
 
 # 7. Caso de Teste: Tela de explorar serviços
+
+
+https://github.com/user-attachments/assets/d1dc46fb-30ed-4627-910f-eaeb6b93cfdf
+
 
 | Campo | Informação |
 |---|---|
@@ -225,6 +242,8 @@
 
 # 8. Caso de Teste: Tela de Meus Agendamentos do cliente
 
+<img src="https://github.com/user-attachments/assets/f41877b5-46b1-4239-8cfa-2964d1637646" width="700">
+
 | Campo | Informação |
 |---|---|
 | **Código do Teste** | CT-008 |
@@ -253,6 +272,8 @@
 
 
 # 9. Caso de teste: Histórico de agendamentos do cliente
+
+<img src="https://github.com/user-attachments/assets/c48fb0e7-262a-4378-97f7-c2213728708f"  width="700">
 
 | Campo | Informação |
 |---|---|
@@ -283,6 +304,10 @@
 
 # 10. Caso de Teste: Avaliação de atendimento pelo cliente
 
+
+https://github.com/user-attachments/assets/d7daa03b-4c3a-4b88-a7c9-c6c509b1f9bc
+
+
 | Campo | Informação |
 |---|---|
 | **Código do Teste** | CT-010 |
@@ -311,6 +336,12 @@
 
 
 # 11. Caso de Teste: Mensagens do cliente
+
+<img src="https://github.com/user-attachments/assets/f3ebcb1a-a2d6-4071-9403-0567b4d5f261" width="700">
+
+
+<img src="https://github.com/user-attachments/assets/1818e4bb-9483-4f5c-9118-f588e778e283" width="700">
+
 
 | Campo | Informação |
 |---|---|
@@ -341,6 +372,8 @@
 
 # 12. Caso de Teste: Programa de fidelidade do cliente
 
+<img src="https://github.com/user-attachments/assets/61621754-63e2-4d50-9fd1-4a1ee783c3d5" width="700">
+
 | Campo | Informação |
 |---|---|
 | **Código do Teste** | CT-012 |
@@ -370,6 +403,11 @@
 
 # 13. Caso de Teste: Perfil do cliente
 
+<img src="https://github.com/user-attachments/assets/0b635621-199b-42e6-b79b-a05210a63ebb" width="700">
+
+<img src="https://github.com/user-attachments/assets/e4726499-5234-4d5c-a17f-c95c2a2174ae"  width="700">
+
+
 | Campo | Informação |
 |---|---|
 | **Código do Teste** | CT-013 |
@@ -395,3 +433,226 @@
 | **Status** | **Aprovado** |
 | **Evidências** | Vídeo |
 | **Observações** | A funcionalidade de exclusão de conta ainda não está disponível no sistema, sendo considerada um plano de implementação futura. |
+
+
+# 14. Caso de Teste: Login do Profissional
+
+<img src="https://github.com/user-attachments/assets/02426ea9-d053-4dce-874d-ad2e9a4a8c22" width="700">
+
+
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-014 |
+| Nome do Teste | Acessar tela de login do profissional |
+| Responsável | Ingrid Almeida |
+| Data do teste | 24/08/2026 |
+| Versão do Sistema | v1.0 |
+| Módulo/Tela | Login do Profissional |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se a tela de login do profissional é apresentada corretamente e se os campos de e-mail e senha permitem o preenchimento dos dados de acesso. |
+| Explicação da tela | A tela de login do profissional permite que usuários cadastrados acessem a área profissional do Schedulesty por meio de suas credenciais. A interface apresenta os campos de e-mail e senha, o botão "Entrar", a opção "Esqueci minha senha", o acesso ao cadastro e a opção para retornar à tela anterior. O campo de e-mail também apresenta uma indicação visual quando o endereço informado é válido. |
+| Pré-condições | O usuário deve possuir uma conta de profissional cadastrada e acessar a opção de entrada como profissional na tela de seleção de tipo de acesso. |
+| Dados de entrada | Endereço de e-mail e senha cadastrados para uma conta de profissional. |
+| Passos para execução | 1. Acessar a página inicial do Schedulesty. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Sou profissional". / 4. Verificar a apresentação da tela de login. / 5. Informar um endereço de e-mail válido. / 6. Informar a senha cadastrada. / 7. Verificar a indicação de validação do e-mail e a apresentação dos demais elementos da tela. |
+| Resultado Esperado | O sistema deve apresentar corretamente a tela de login do profissional, permitindo o preenchimento dos campos de e-mail e senha. O endereço de e-mail válido deve apresentar a indicação de validação, e os demais botões e opções devem estar disponíveis para utilização. |
+| Resultado Obtido | A tela de login do profissional foi apresentada corretamente. Os campos de e-mail e senha foram exibidos, com os dados de acesso preenchidos. O sistema apresentou a indicação visual de e-mail válido, enquanto a senha permaneceu oculta por meio de caracteres de proteção. Também foram exibidas corretamente as opções "Entrar", "Esqueci minha senha", "Cadastre-se" e "Voltar". |
+| Status | **Aprovado** |
+| Evidências | Captura de tela |
+| Observações | Nenhuma |
+
+
+# 15. Caso de Teste: Painel Inicial do Profissional – Visão Geral
+
+<img src="https://github.com/user-attachments/assets/0a0d66bb-d83d-4465-af76-a9f7dd006232" width="700">
+
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-015 |
+| Nome do Teste | Visualizar painel inicial do profissional |
+| Responsável | Ingrid Almeida |
+| Data do teste | 16/11/2026 |
+| Versão do Sistema | v1.0 |
+| Módulo/Tela | Painel Inicial do Profissional |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se o painel inicial do profissional apresenta corretamente os indicadores de desempenho, os próximos agendamentos e as opções de navegação disponíveis no sistema. |
+| Explicação da tela | O painel inicial apresenta uma visão geral das atividades do profissional. A tela disponibiliza indicadores referentes aos agendamentos do dia, pendências de confirmação, faturamento mensal e avaliação média. Também apresenta uma tabela com os próximos agendamentos, contendo informações sobre os clientes, serviços, datas, horários e status. O menu lateral permite acessar diferentes funcionalidades, como Agenda, Agendamentos, Histórico, Serviços, Disponibilidade, Feedbacks, Financeiro, Estoque, Relatórios e Notificações. |
+| Pré-condições | O profissional deve possuir uma conta cadastrada, realizar o login corretamente e acessar a área profissional do sistema. |
+| Dados de entrada | Dados cadastrados no sistema referentes aos agendamentos, faturamento, avaliações e informações dos clientes. |
+| Passos para execução | 1. Acessar a página inicial do Schedulesty. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Sou profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área profissional do sistema. / 6. Verificar a apresentação dos indicadores do painel inicial. / 7. Verificar a tabela de próximos agendamentos. / 8. Verificar as opções disponíveis no menu lateral. |
+| Resultado Esperado | O sistema deve apresentar corretamente o painel inicial do profissional, exibindo os indicadores de agendamentos, pendências de confirmação, faturamento e avaliação média. A tabela deve apresentar os próximos agendamentos com suas respectivas informações, e o menu lateral deve disponibilizar as opções de navegação do sistema. |
+| Resultado Obtido | O painel inicial foi apresentado corretamente, exibindo 3 agendamentos hoje, 0 pendências de confirmação, R$ 45,00 de faturamento do mês e avaliação média de 4,5. A tabela de próximos agendamentos apresentou os registros com informações dos clientes, serviços, datas, horários e status de confirmação. O menu lateral também apresentou as opções de navegação disponíveis na área profissional. |
+| Status | **Aprovado** |
+| Evidências | Captura de tela |
+| Observações | Nenhuma |
+
+# 16. Caso de Teste: Agenda do Profissional 
+
+<img src="https://github.com/user-attachments/assets/95aaafb1-6a7d-43e4-86e1-cdc799baaa39" width="700">
+
+
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-016 |
+| Nome do Teste | Agenda do Profissional |
+| Responsável | Ingrid Almeida |
+| Data do teste | 16/11/2026 |
+| Versão do Sistema | v1.0 |
+| Módulo/Tela | Agendamentos |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se o profissional consegue visualizar e gerenciar as solicitações de agendamento realizadas pelos clientes, identificando seus respectivos horários, serviços e status. |
+| Explicação da tela | A tela "Agendamentos" permite que o profissional gerencie as solicitações realizadas pelos clientes. A interface apresenta três categorias: "Pendentes", "Confirmados" e "Em aberto", permitindo organizar os agendamentos de acordo com seus status. Cada registro apresenta o nome do cliente, serviço solicitado, data, horário e situação do agendamento. Também disponibiliza opções de interação, como visualizar mensagens, consultar detalhes, confirmar, concluir ou cancelar um agendamento. |
+| Pré-condições | O profissional deve possuir uma conta cadastrada, realizar o login corretamente e acessar a área profissional do sistema. Devem existir solicitações de agendamento registradas. |
+| Dados de entrada | Dados de agendamento registrados no sistema, contendo informações do cliente, serviço solicitado, data, horário e status da solicitação. |
+| Passos para execução | 1. Acessar a página inicial do Schedulesty. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Sou profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área profissional do sistema. / 6. Selecionar a opção "Agendamentos" no menu lateral. / 7. Verificar as categorias "Pendentes", "Confirmados" e "Em aberto". / 8. Verificar as informações apresentadas na lista de solicitações. / 9. Identificar as opções de gerenciamento disponíveis para o agendamento. |
+| Resultado Esperado | O sistema deve apresentar corretamente as solicitações de agendamento, organizadas de acordo com seus respectivos status. Cada registro deve exibir as informações do cliente, serviço, data e horário, disponibilizando as opções de gerenciamento correspondentes. |
+| Resultado Obtido | A tela de gerenciamento de agendamentos foi acessada corretamente. Foram apresentadas as categorias "Pendentes", "Confirmados" e "Em aberto". Na categoria de pendentes, foi exibida uma solicitação da cliente Ana Lívia, referente ao serviço de Sobrancelha, agendado para 17/11/2026 às 10:45. O registro apresentou o status "Pendente" e as opções de visualizar mensagens, consultar detalhes, confirmar, concluir e cancelar o agendamento. |
+| Status | **Aprovado** |
+| Evidências | Captura de tela  |
+| Observações | Nenhuma |
+
+# 17. Caso de Teste: Histórico de Agendamentos do Profissional
+
+<img src="https://github.com/user-attachments/assets/00755fb5-23c7-44be-b7c2-6a27cf68d5d8" width="700">
+
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-017 |
+| Nome do Teste | Consultar histórico de agendamentos |
+| Responsável | Ingrid Almeida |
+| Data do teste | 16/11/2026 |
+| Versão do Sistema | v1.0 |
+| Módulo/Tela | Histórico |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se o profissional consegue consultar o histórico de agendamentos, visualizando os atendimentos concluídos e cancelados. |
+| Explicação da tela | A tela "Histórico" permite que o profissional consulte os agendamentos realizados anteriormente. A interface apresenta uma tabela com informações dos clientes, serviços, datas, horários e status dos atendimentos. Os registros são identificados como "Concluído" ou "Cancelado", permitindo acompanhar os atendimentos anteriores. |
+| Pré-condições | O profissional deve possuir uma conta cadastrada, realizar o login corretamente e acessar a área profissional do sistema. Devem existir registros de agendamentos anteriores. |
+| Dados de entrada | Dados de agendamentos registrados no sistema, contendo nomes dos clientes, serviços realizados, datas, horários e respectivos status. |
+| Passos para execução | 1. Acessar a página inicial do Schedulesty. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Sou profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área profissional do sistema. / 6. Selecionar a opção "Histórico" no menu lateral. / 7. Verificar a apresentação dos registros de agendamentos anteriores. / 8. Conferir as informações dos clientes, serviços, datas, horários e status apresentados. |
+| Resultado Esperado | O sistema deve apresentar corretamente o histórico de agendamentos, exibindo os registros anteriores com suas respectivas informações e identificando os atendimentos como concluídos ou cancelados. |
+| Resultado Obtido | A tela de histórico foi acessada corretamente e apresentou os registros de agendamentos anteriores. Foram exibidos atendimentos referentes aos serviços de Sobrancelha, Unha e Design, com informações dos clientes, datas, horários e respectivos status. Os registros apresentaram corretamente as situações "Concluído" e "Cancelado". |
+| Status | **Aprovado** |
+| Evidências | Captura de tela |
+| Observações | Nenhuma |
+
+# 18. Caso de Teste: Gerenciamento de Serviços do Profissional
+
+<img src="https://github.com/user-attachments/assets/3a403287-c5bc-48a4-bef8-c6dfdcc1a04b" width="700">
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-018 |
+| Nome do Teste | Visualizar serviços cadastrados |
+| Responsável | Ingrid Almeida |
+| Data do teste | 16/11/2026 |
+| Versão do Sistema | v1.0 |
+| Módulo/Tela | Serviços |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se o profissional consegue visualizar os serviços cadastrados no sistema, consultando suas informações e identificando as opções disponíveis para gerenciamento. |
+| Explicação da tela | A tela "Serviços" permite que o profissional gerencie os serviços oferecidos aos clientes. A interface apresenta os serviços cadastrados em formato de cartões, contendo nome, categoria, valor, duração e situação. Também disponibiliza as opções "Novo serviço", "Editar", "Desativar" e "Excluir", permitindo o gerenciamento dos serviços oferecidos. |
+| Pré-condições | O profissional deve possuir uma conta cadastrada, realizar o login corretamente e acessar a área profissional do sistema. Deve existir pelo menos um serviço cadastrado. |
+| Dados de entrada | Dados dos serviços registrados no sistema, contendo nome, categoria, valor, duração e situação. |
+| Passos para execução | 1. Acessar a página inicial do Schedulesty. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Sou profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área profissional do sistema. / 6. Selecionar a opção "Serviços" no menu lateral. / 7. Verificar a apresentação dos serviços cadastrados. / 8. Conferir as informações de nome, categoria, valor, duração e situação. / 9. Verificar as opções disponíveis para gerenciamento dos serviços. |
+| Resultado Esperado | O sistema deve apresentar corretamente os serviços cadastrados, exibindo suas respectivas informações e disponibilizando as opções para adicionar, editar, desativar ou excluir serviços. |
+| Resultado Obtido | A tela de serviços foi acessada corretamente e apresentou o serviço "Sobrancelha", pertencente à categoria "Sobrancelhas". Foram exibidos o valor de R$ 45,00, a duração de 45 minutos e a situação "Ativo". Também foram apresentadas as opções "Novo serviço", "Editar", "Desativar" e "Excluir". |
+| Status | **Aprovado** |
+| Evidências | Captura de tela |
+| Observações | Nenhuma |
+
+# 19. Caso de Teste: Gerenciamento de Disponibilidade do Profissional
+
+<img src="https://github.com/user-attachments/assets/c54632e0-692e-4ccc-a975-94caafb757a8" width= "700" >
+
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-019 |
+| Nome do Teste | Visualizar horários de disponibilidade |
+| Responsável | Ingrid Almeida |
+| Data do teste | 16/11/2026 |
+| Versão do Sistema | v1.0 |
+| Módulo/Tela | Disponibilidade |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Alta |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se o profissional consegue visualizar seus horários de atendimento, incluindo os dias disponíveis, períodos de trabalho e intervalos de pausa. |
+| Explicação da tela | A tela "Disponibilidade" permite que o profissional organize seus horários de atendimento durante a semana. A interface apresenta os dias da semana e os respectivos períodos de trabalho cadastrados. Também disponibiliza opções para adicionar horários, configurar pausas, desativar e excluir períodos de disponibilidade. |
+| Pré-condições | O profissional deve possuir uma conta cadastrada, realizar o login corretamente e acessar a área profissional do sistema. Devem existir horários de disponibilidade cadastrados. |
+| Dados de entrada | Dados de disponibilidade registrados no sistema, contendo dias da semana, horários de início e término e períodos de pausa. |
+| Passos para execução | 1. Acessar a página inicial do Schedulesty. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Sou profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área profissional do sistema. / 6. Selecionar a opção "Disponibilidade" no menu lateral. / 7. Verificar a apresentação dos dias da semana. / 8. Conferir os horários de atendimento cadastrados. / 9. Verificar a apresentação dos intervalos de pausa e das opções de gerenciamento. |
+| Resultado Esperado | O sistema deve apresentar corretamente os dias da semana e os horários de disponibilidade cadastrados, incluindo os períodos de pausa. Também deve disponibilizar as opções para adicionar horários, configurar pausas, desativar e excluir períodos. |
+| Resultado Obtido | A tela de disponibilidade foi acessada corretamente e apresentou os horários cadastrados para os dias da semana. Foram exibidos os seguintes períodos: segunda-feira, das 13:00 às 17:00; terça-feira, das 10:00 às 17:00, com pausa das 12:30 às 13:30; e quarta-feira, das 10:00 às 16:00, com pausa das 12:00 às 13:00. O domingo foi apresentado sem horários cadastrados. Também foram exibidas as opções "+ Horário", "Pausa", "Desativar" e "Excluir". |
+| Status | **Aprovado** |
+| Evidências | Captura de tela |
+| Observações | Nenhuma |
+
+# 20. Caso de Teste: Consulta de Feedbacks do Profissional
+
+<img src="https://github.com/user-attachments/assets/625b0c5d-06db-4583-b137-ec4ddca035ea" width= "700" >
+
+
+| Campo | Valor |
+|--------|----------------|
+| Código do Teste | CT-020 |
+| Nome do Teste | Consultar avaliações e feedbacks dos clientes |
+| Responsável | Ingrid Almeida |
+| Data do teste | 16/11/2026 |
+| Versão do Sistema | v1.0 |
+| Módulo/Tela | Feedbacks |
+| Tipo de teste | Visual e Funcional |
+| Prioridade | Média |
+
+## Descrição do Cenário
+
+| Campo | Valor |
+|--------|----------------|
+| Objetivo do Teste | Verificar se o profissional consegue consultar as avaliações realizadas pelos clientes, visualizando as notas atribuídas, os comentários e a média geral de satisfação. |
+| Explicação da tela | A tela "Feedbacks" permite que o profissional acompanhe as avaliações recebidas pelos clientes após os atendimentos. A interface apresenta a média geral das avaliações e os feedbacks individuais, contendo o nome do cliente, serviço realizado, data, horário, quantidade de estrelas e comentário. |
+| Pré-condições | O profissional deve possuir uma conta cadastrada, realizar o login corretamente e acessar a área profissional do sistema. Devem existir avaliações registradas pelos clientes. |
+| Dados de entrada | Dados de avaliações cadastradas no sistema, contendo identificação dos clientes, serviços realizados, datas, horários, notas e comentários. |
+| Passos para execução | 1. Acessar a página inicial do Schedulesty. / 2. Selecionar a opção "Entrar". / 3. Selecionar "Sou profissional". / 4. Informar os dados de login do profissional. / 5. Acessar a área profissional do sistema. / 6. Selecionar a opção "Feedbacks" no menu lateral. / 7. Verificar a apresentação da média geral das avaliações. / 8. Consultar os feedbacks registrados pelos clientes. / 9. Conferir as notas, os comentários, os serviços e as datas apresentados. |
+| Resultado Esperado | O sistema deve apresentar corretamente a média geral das avaliações e os feedbacks registrados pelos clientes, exibindo suas respectivas notas, comentários, serviços realizados e datas dos atendimentos. |
+| Resultado Obtido | A tela de feedbacks foi acessada corretamente e apresentou a avaliação média de 4,5 estrelas. Foram exibidas quatro avaliações realizadas pela cliente Ana Lívia, referentes aos serviços de Sobrancelha e Unha. Os registros apresentaram as respectivas datas, horários, notas atribuídas e comentários dos atendimentos. |
+| Status | **Aprovado** |
+| Evidências | Captura de tela |
+| Observações | Nenhuma |
+
+<img src="https://github.com/user-attachments/assets/5b5dd5e2-9f29-4a9f-803e-1b268b58c6aa" width= "700" >
+<img src="https://github.com/user-attachments/assets/b7744825-c3f0-47a0-a8a3-0f3000dacc9b" width= "700" >
