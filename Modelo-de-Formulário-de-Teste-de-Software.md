@@ -654,5 +654,227 @@ https://github.com/user-attachments/assets/d7daa03b-4c3a-4b88-a7c9-c6c509b1f9bc
 | Evidências | Captura de tela |
 | Observações | Nenhuma |
 
+
+# CT-021 – Controle financeiro do profissional
+
 <img src="https://github.com/user-attachments/assets/5b5dd5e2-9f29-4a9f-803e-1b268b58c6aa" width= "700" >
 <img src="https://github.com/user-attachments/assets/b7744825-c3f0-47a0-a8a3-0f3000dacc9b" width= "700" >
+
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-021 |
+| **Nome do Teste** | Controle financeiro do profissional |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 16/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Financeiro |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Alta |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o profissional consegue acompanhar e gerenciar suas movimentações financeiras pelo sistema. |
+| **Explicação da tela** | A tela de controle financeiro apresenta um resumo das receitas, despesas e lucro líquido do profissional. Também disponibiliza filtros por mês, semestre e ano, gráfico de evolução financeira e uma lista de lançamentos contendo data, descrição, categoria, forma de pagamento e valor. A funcionalidade permite adicionar novos lançamentos e excluir registros existentes. |
+| **Pré-condições** | O profissional deve estar conectado à sua conta e possuir acesso ao módulo financeiro. |
+| **Dados de entrada** | Informações de lançamentos financeiros, como descrição, categoria, forma de pagamento e valor. |
+| **Passos para execução** | 1. Acessar a conta do profissional. / 2. Abrir a seção "Financeiro". / 3. Verificar os valores de receita, despesa e lucro líquido. / 4. Conferir os filtros de período disponíveis. / 5. Verificar o gráfico de evolução mensal. / 6. Conferir a lista de lançamentos financeiros. / 7. Verificar a opção de adicionar novo lançamento. / 8. Verificar a opção de excluir lançamentos existentes. |
+| **Resultado Esperado** | O sistema deve apresentar corretamente o resumo financeiro, os gráficos e os lançamentos, permitindo adicionar e excluir registros e consultar os dados por diferentes períodos. |
+| **Resultado Obtido** | A tela de controle financeiro foi exibida corretamente, apresentando os indicadores de receita, despesa e lucro líquido, o gráfico de evolução financeira e a lista de lançamentos, além das opções de adicionar e excluir registros. |
+| **Status** | Aprovado |
+| **Evidências** | Capturas de tela |
+| **Observações** | Nenhuma |
+
+
+
+# CT-022 – Controle de estoque do profissional
+
+<img src="https://github.com/user-attachments/assets/547bc684-1f9c-49af-a484-320315efd14c" width= "700" >
+
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-022 |
+| **Nome do Teste** | Controle de estoque do profissional |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 16/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Estoque |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Alta |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o profissional consegue controlar e gerenciar os produtos cadastrados em seu estoque. |
+| **Explicação da tela** | A tela apresenta os produtos cadastrados, suas categorias, quantidades atuais, quantidades mínimas, custos unitários e fornecedores. Também possui indicadores de estoque baixo ou zerado e filtros para visualizar todos os produtos ou separá-los por situação. Cada produto disponibiliza opções para movimentar, consultar histórico, editar e excluir. |
+| **Pré-condições** | O profissional deve estar conectado à sua conta e possuir acesso ao módulo de estoque. |
+| **Dados de entrada** | Nome do produto, categoria, quantidade, quantidade mínima, custo unitário e fornecedor. |
+| **Passos para execução** | 1. Acessar a conta do profissional. / 2. Abrir a seção "Estoque". / 3. Verificar os produtos cadastrados e suas informações. / 4. Conferir os indicadores de estoque baixo ou zerado. / 5. Testar os filtros de visualização. / 6. Verificar a opção de adicionar novo produto. / 7. Conferir as opções de movimentação, histórico, edição e exclusão dos produtos. |
+| **Resultado Esperado** | O sistema deve apresentar corretamente os produtos e suas informações, identificar situações de estoque baixo ou zerado e disponibilizar as funcionalidades de gerenciamento dos produtos. |
+| **Resultado Obtido** | A tela de estoque foi exibida corretamente, apresentando os produtos cadastrados, suas quantidades, custos e demais informações, além dos indicadores de estoque baixo ou zerado e das opções de gerenciamento. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela. |
+| **Observações** | Nenhuma |
+
+
+# CT-023 – Relatórios do profissional
+
+<img src="https://github.com/user-attachments/assets/3ee2d3de-dfc8-4115-ba21-385f122b772c" width="700" >
+
+<img src="https://github.com/user-attachments/assets/a98970a0-4bbe-4788-a207-8cde352f33a2" width="700" >
+
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-023 |
+| **Nome do Teste** | Relatórios do profissional |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 16/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Relatórios |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o profissional consegue visualizar e analisar relatórios relacionados aos atendimentos realizados. |
+| **Explicação da tela** | A tela apresenta uma análise dos atendimentos, permitindo filtrar os dados por hoje, semana, mês ou período personalizado. Exibe indicadores de total de agendamentos, atendimentos concluídos, cancelados e taxa de cancelamento. Também apresenta gráficos, serviços mais realizados, horários de pico e detalhamento dos registros. Disponibiliza opções para exportar os relatórios nos formatos CSV e PDF. |
+| **Pré-condições** | O profissional deve estar conectado à sua conta e possuir acesso ao módulo de relatórios. |
+| **Dados de entrada** | Período desejado para consulta, incluindo data inicial e data final para filtros personalizados. |
+| **Passos para execução** | 1. Acessar a conta do profissional. / 2. Abrir a seção "Relatórios". / 3. Selecionar um dos períodos disponíveis. / 4. Caso necessário, informar uma data inicial e final e clicar em "Filtrar". / 5. Conferir os indicadores e gráficos apresentados. / 6. Verificar os serviços mais realizados e os horários de pico. / 7. Conferir o detalhamento dos atendimentos. / 8. Verificar as opções de exportação CSV e PDF. |
+| **Resultado Esperado** | O sistema deve apresentar os dados dos atendimentos de acordo com o período selecionado, disponibilizando indicadores, gráficos, detalhamentos e opções de exportação. |
+| **Resultado Obtido** | Os relatórios foram apresentados corretamente, exibindo os indicadores, gráficos, serviços mais realizados, horários de pico e detalhamento dos registros, além das opções de exportação. |
+| **Status** | Aprovado |
+| **Evidências** | Capturas de tela|
+| **Observações** | Nenhuma |
+
+
+# CT-024 – Notificações do profissional
+
+<img src="https://github.com/user-attachments/assets/73dc4c8f-2472-4c27-838a-ee58b345cce8" width= "700" >
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-024 |
+| **Nome do Teste** | Notificações do profissional |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 16/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Notificações |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o profissional consegue visualizar as notificações referentes aos agendamentos e cancelamentos realizados pelos clientes. |
+| **Explicação da tela** | A tela apresenta uma lista de notificações com informações sobre novos agendamentos solicitados e cancelamentos realizados pelos clientes. Cada notificação exibe o nome do cliente, o serviço, a data e o horário do atendimento, além da data e hora em que a solicitação ou o cancelamento ocorreu. As notificações também apresentam o status de leitura. |
+| **Pré-condições** | O profissional deve estar conectado à sua conta e possuir notificações registradas no sistema. |
+| **Dados de entrada** | Registros de solicitações de agendamento e cancelamentos realizados por clientes. |
+| **Passos para execução** | 1. Acessar a conta do profissional. / 2. Abrir a seção "Notificações". / 3. Visualizar a lista de notificações disponíveis. / 4. Conferir as informações dos agendamentos solicitados. / 5. Conferir as informações dos cancelamentos realizados. / 6. Verificar a identificação das notificações como lidas. |
+| **Resultado Esperado** | O sistema deve apresentar corretamente as notificações de novos agendamentos e cancelamentos, exibindo os dados correspondentes e seus respectivos status de leitura. |
+| **Resultado Obtido** | As notificações foram exibidas corretamente, apresentando os dados dos clientes, serviços, datas, horários e status de leitura. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela |
+| **Observações** | Nenhuma |
+
+
+# CT-025 – Campanhas e promoções do profissional
+
+<img src="https://github.com/user-attachments/assets/6b472daf-e7b5-4266-8da2-7266887b16cf" width= "700">
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-025 |
+| **Nome do Teste** | Campanhas e promoções do profissional |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 16/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Comunicação |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o profissional consegue criar, gerenciar e disparar campanhas e promoções destinadas aos clientes cadastrados. |
+| **Explicação da tela** | A tela de Comunicação apresenta as campanhas e promoções cadastradas pelo profissional. Permite visualizar o título, a descrição, o status da campanha e os indicadores de mensagens enviadas, abertas e taxa de abertura. Também disponibiliza as opções de disparar, editar e excluir campanhas, além da criação de novas campanhas. |
+| **Pré-condições** | O profissional deve estar conectado à sua conta e possuir acesso ao módulo de Comunicação. |
+| **Dados de entrada** | Título, descrição e informações da campanha ou promoção. |
+| **Passos para execução** | 1. Acessar a conta do profissional. / 2. Abrir a seção "Comunicação". / 3. Visualizar as campanhas cadastradas. / 4. Verificar as informações e os indicadores apresentados. / 5. Clicar em "Nova campanha" para cadastrar uma campanha ou selecionar uma já existente. / 6. Utilizar as opções de editar, excluir ou disparar a campanha. / 7. Verificar o status após o disparo. |
+| **Resultado Esperado** | O sistema deve permitir o cadastro e gerenciamento das campanhas, além de realizar o envio das promoções aos clientes cadastrados, apresentando os indicadores de envio e abertura das mensagens. |
+| **Resultado Obtido** | O sistema permite visualizar, cadastrar, editar, excluir e disparar campanhas. Ao realizar o disparo, a campanha é enfileirada para envio, porém as mensagens ainda não chegam efetivamente aos clientes. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela|
+| **Observações** | O disparo das campanhas funciona, mas o envio efetivo das mensagens aos clientes cadastrados ainda não está implementado ou funcionando corretamente. A conclusão dessa funcionalidade fica como melhoria futura do sistema. |
+
+
+# CT-026 – Programa de fidelidade do profissional
+
+<img src="https://github.com/user-attachments/assets/20d72a06-9ae8-47c8-ab5f-d3aedff32f63" width= "700">
+
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-026 |
+| **Nome do Teste** | Programa de fidelidade do profissional |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 16/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Programa de fidelidade – Extras |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o profissional consegue visualizar e configurar o programa de fidelidade, acompanhando a pontuação e os benefícios oferecidos aos clientes. |
+| **Explicação da tela** | A tela apresenta informações gerais do programa de fidelidade, como a quantidade de clientes cadastrados e a quantidade de pontos concedidos por real gasto. Também exibe os níveis Bronze, Prata, Ouro e Diamante, com suas respectivas faixas de pontuação e benefícios. Além disso, apresenta um ranking dos clientes participantes, organizado de acordo com a pontuação acumulada, e disponibiliza a opção "Configurar". |
+| **Pré-condições** | O profissional deve estar conectado à sua conta e possuir acesso ao módulo de fidelidade. |
+| **Dados de entrada** | Configurações do programa de fidelidade e dados de pontuação dos clientes participantes. |
+| **Passos para execução** | 1. Acessar a conta do profissional. / 2. Abrir a seção "Extras". / 3. Visualizar os dados gerais do programa de fidelidade. / 4. Conferir os níveis e benefícios disponíveis. / 5. Verificar o ranking de clientes e suas respectivas pontuações. / 6. Clicar em "Configurar" para acessar as opções de configuração do programa. |
+| **Resultado Esperado** | O sistema deve apresentar corretamente as informações do programa de fidelidade, os níveis, benefícios, pontuações e ranking dos clientes, permitindo o acesso às configurações. |
+| **Resultado Obtido** | As informações do programa de fidelidade foram apresentadas corretamente, incluindo a quantidade de clientes participantes, a pontuação por real gasto, os níveis de benefícios e o ranking de clientes. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela|
+| **Observações** | Nenhuma |
+
+
+# CT-027 – Perfil profissional
+
+<img src="https://github.com/user-attachments/assets/662869b6-ac5c-44d1-a760-bab7d7d023cc" width= "700" >
+
+| Campo | Informação |
+|---|---|
+| **Código do Teste** | CT-027 |
+| **Nome do Teste** | Perfil profissional |
+| **Responsável** | Ingrid Almeida |
+| **Data do teste** | 16/11/2026 |
+| **Versão do Sistema** | v2.0 |
+| **Módulo/Tela** | Perfil |
+| **Tipo de teste** | Funcional |
+| **Prioridade** | Média |
+
+## Descrição do Cenário ##
+
+| Item | Descrição |
+|---|---|
+| **Objetivo do Teste** | Verificar se o profissional consegue visualizar e atualizar seus dados cadastrais, alterar sua foto de perfil e acessar a opção de redefinição de senha. |
+| **Explicação da tela** | A tela apresenta os dados profissionais, incluindo foto, nome, especialidade, telefone e e-mail. Permite trocar a foto e salvar alterações nos dados editáveis. Também possui uma seção de segurança com a opção "Redefinir senha", que envia um link para alteração da senha por e-mail. |
+| **Pré-condições** | O profissional deve estar conectado à sua conta. |
+| **Dados de entrada** | Nome, especialidade, telefone, foto de perfil e e-mail cadastrado. |
+| **Passos para execução** | 1. Acessar a conta do profissional. / 2. Abrir a seção "Perfil". / 3. Visualizar os dados profissionais cadastrados. / 4. Verificar a opção de trocar foto. / 5. Alterar os dados desejados. / 6. Clicar em "Salvar alterações". / 7. Conferir se as informações foram atualizadas. / 8. Verificar a seção "Segurança" e a opção "Redefinir senha". |
+| **Resultado Esperado** | O sistema deve apresentar os dados profissionais corretamente, permitir a atualização das informações e disponibilizar a opção de redefinição de senha por e-mail. |
+| **Resultado Obtido** | A tela de perfil apresentou os dados profissionais e as opções de edição, troca de foto, salvamento de alterações e redefinição de senha. |
+| **Status** | Aprovado |
+| **Evidências** | Captura de tela do perfil profissional. |
+| **Observações** | O sistema ainda não disponibiliza uma opção para exclusão da conta profissional. A implementação dessa funcionalidade fica prevista como melhoria futura do sistema. |
