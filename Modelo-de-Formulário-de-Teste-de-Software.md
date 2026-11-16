@@ -90,9 +90,11 @@
 # 4. Caso de Teste: Confirmação de E-mail
 
 **Imagem 1: E-mail de confirmação recebido:**
+
 <img src="https://github.com/user-attachments/assets/0f821e77-ac17-4a3d-9cbe-c188403427aa" width="400"/>
 
 **Imagem 2: Confirmação do e-mail:**
+
 <img src="https://github.com/user-attachments/assets/ee7ba4bd-5b2c-4db7-bdd4-4eda4552ba45" width="400"/> 
 
 | Campo | Valor |
@@ -125,12 +127,15 @@
 # 5. Caso de Teste: Recuperação e Redefinição de Senha
 
 **Imagem 3: E-mail de redefinição recebido:**
+
 <img src="https://github.com/user-attachments/assets/683823bc-5dbd-4164-82cf-f4b2197c8a29" width="400"/> 
 
 **Imagem 4: Redefinição da senha:**
+
 <img src="https://github.com/user-attachments/assets/37f5d67c-adbd-4dba-a2b3-5cedffe18357" width="400"/> 
 
 **Imagem 5: Confirmação da senha:**
+
 <img src="https://github.com/user-attachments/assets/b40b659a-2f05-41da-ba6f-ea5acc03f766" width="400"/> 
 
 
